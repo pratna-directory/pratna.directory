@@ -1,0 +1,7 @@
+The files in this folder are taken from Hyperglot 0.8.2
+(https://github.com/rosettatype/hyperglot), a database of how the world's languages
+are written, by Rosetta Type (https://rosettatype.com) and its contributors.
+Licensed under the Apache License, Version 2.0 (LICENSE in this folder).
+
+Changed for pratna.directory: converted from YAML to JSON and cut down to what
+প্রত্নলিপি uses. ../README.md says what was taken and what was changed.

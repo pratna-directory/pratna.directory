@@ -1,0 +1,502 @@
+{
+  "slug": "pratna",
+  "status": "draft",
+  "special_theme": "inverted",
+  "editorial": {
+    "created_at": "2026-11-07T12:00:00Z",
+    "updated_at": "2026-11-28T19:53:22Z",
+    "version": "1.1.3",
+    "content_hash": "e5641b6b894b3fcc",
+    "editorial_notes": "Test entry for branching etymologies, and the first half of the project's name. The etymology of प्रत्न follows the standard reconstructions; the Rigveda quotation has Griffith's 1896 translation. Sanskrit forms are written in Bengali script on purpose."
+  },
+  "headword": {
+    "target_script": {
+      "text": "প্রত্ন",
+      "transliteration": "Pratna"
+    },
+    "latin_script": "Pratna",
+    "source_script": {
+      "text": "প্রত্ন",
+      "lang": "sa",
+      "script": "Beng",
+      "transliteration": "pratná"
+    },
+    "part_of_speech": "adjective",
+    "name_usage": {
+      "kind": "name",
+      "positions": [
+        "last"
+      ],
+      "note": {
+        "en": "Based on its only known bearer, whose name ends in it.",
+        "bn": "এর একমাত্র পরিচিত নামধারীর ভিত্তিতে, যাঁর নামের শেষে এটি আছে।"
+      }
+    },
+    "grammatical_number": "",
+    "gender_usage": {
+      "primary": "",
+      "tendency": "Very rare as a personal name.",
+      "tendency_bn": "ব্যক্তিনাম হিসেবে খুবই বিরল।",
+      "distribution": {
+        "masculine": "",
+        "feminine": ""
+      }
+    },
+    "orthography": {
+      "canonical_bn": "প্রত্ন",
+      "variants": [],
+      "common_misspellings": [
+        "প্রত্নো"
+      ],
+      "latin_spellings": [
+        "Protno"
+      ]
+    }
+  },
+  "phonetics": {
+    "target": {
+      "ipa": "/pɾot̪.no/",
+      "stress": "primary_initial"
+    },
+    "source": {
+      "ipa": "/pɾɐt.nɐ́/",
+      "stress": "ultimate"
+    }
+  },
+  "semantics": {
+    "primary_domain": "Antiquity & Knowledge",
+    "categories": [
+      "Antiquity",
+      "Knowledge"
+    ],
+    "tags": {
+      "en": [
+        "ancient",
+        "old",
+        "tradition",
+        "knowledge"
+      ],
+      "bn": [
+        "প্রাচীন",
+        "পুরাতন",
+        "ঐতিহ্য",
+        "জ্ঞান"
+      ]
+    },
+    "mood": {
+      "en": [],
+      "bn": []
+    }
+  },
+  "definitions": {
+    "bn": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "প্রাচীন, পুরাতন।",
+          "context": "সংস্কৃত ও বাংলা দুই ভাষাতেই।"
+        },
+        {
+          "sense_id": 2,
+          "gloss": "পূর্ববর্তী, আগেকার।",
+          "context": "সংস্কৃতে।"
+        },
+        {
+          "sense_id": 3,
+          "gloss": "ঐতিহ্যগত, প্রথাগত।",
+          "context": "সংস্কৃতে।"
+        },
+        {
+          "sense_id": 4,
+          "gloss": "প্রাচীন কালের বিদ্যাবিষয়ক শব্দের পূর্বাংশ।",
+          "context": "বাংলায়, যেমন ‘প্রত্নতত্ত্ব’।"
+        }
+      ],
+      "cultural_note": "সংস্কৃত থেকে সরাসরি নেওয়া তৎসম শব্দ। ব্যক্তিনাম হিসেবে খুবই বিরল। এই অভিধানের নাম ‘প্রত্নকোষ’-এর প্রথম অংশ এটিই।"
+    },
+    "en": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "Ancient, old.",
+          "context": "In both Sanskrit and Bengali."
+        },
+        {
+          "sense_id": 2,
+          "gloss": "Former, preceding.",
+          "context": "In Sanskrit."
+        },
+        {
+          "sense_id": 3,
+          "gloss": "Traditional, customary.",
+          "context": "In Sanskrit."
+        },
+        {
+          "sense_id": 4,
+          "gloss": "Palaeo-, archae-.",
+          "context": "As a prefix in Bengali, as in প্রত্নতত্ত্ব, “archaeology”."
+        }
+      ],
+      "cultural_note": "A learned word borrowed directly from Sanskrit, very rare as a personal name, and the first half of this dictionary's name, প্রত্নকোষ."
+    }
+  },
+  "attestations": [
+    {
+      "id": "ATT-PRATNA-01",
+      "type": "vedic",
+      "source": {
+        "title": "Rigveda",
+        "title_bn": "ঋগ্বেদ",
+        "reference": "6.18.5",
+        "reference_bn": "৬.১৮.৫",
+        "century_ce": "ca. 1500–1000 BCE",
+        "shastra": "rigveda/6/18#5"
+      },
+      "original_script": "তন্নঃ॑ প্র॒ত্নং স॒খ্যম॑স্তু যু॒ষ্মে ই॒ত্থা ৱদ॑দ্ভির্ৱ॒লমঙ্গি॑রোভিঃ।\nহন্ন॑চ্যুতচ্যুদ্দস্মে॒ষয়॑ন্তমৃ॒ণোঃ পুরো॒ ৱি দুরো॑ অস্য॒ বিশ্বাঃ॑॥",
+      "lang": "sa",
+      "script": "Beng",
+      "transliteration": "tannaḥ pratnaṃ sakhyamastu yuṣme itthā vadadbhirvalamaṅgirobhiḥ\nhannacyutacyuddasmeṣayantamṛṇoḥ puro vi duro asya viśvāḥ",
+      "translations": {
+        "bn": "তোমাদের সঙ্গে এবং এখানে বলের কথা বলা অঙ্গিরসদের সঙ্গে আমাদের এই প্রাচীন সখ্য থাকুক।\nহে অপরূপ, অটলকে যিনি টলান, তুমি তার সতেজ শক্তির মধ্যেই তাকে আঘাত করেছ, ভেঙেছ তার দ্বার ও দুর্গ।",
+        "en": "Be this our ancient bond of friendship with you and with Angirases here who speak of Vala.\nThou, Wondrous, Shaker of things firm, didst smite him in his fresh strength, and force his doors and castles."
+      },
+      "lexicographical_comment": "English: Ralph T.H. Griffith, 1896.",
+      "lexicographical_comment_bn": "ইংরেজি অনুবাদ: রাল্ফ টি. এইচ. গ্রিফিথ, ১৮৯৬।",
+      "earliest": true
+    }
+  ],
+  "convergence_type": "competing_explanations",
+  "editorial_verdict": {
+    "primary_trajectory_id": "TRAJ-PRATNA-PIE",
+    "summary": {
+      "en": "Probably from Proto-Indo-European *prot(n̥)nós, itself from *pró and *-tn̥nós, and possibly related to Ancient Greek προταινί and Latin protinus. On the surface, the Sanskrit word divides into প্র- and -ত্ন. The traditional explanation instead derives it from *প্রগত্ন, “relating to that which has gone before”, whose middle part -গ- was later lost.",
+      "bn": "সম্ভবত প্রত্ন-ইন্দো-ইউরোপীয় *prot(n̥)nós থেকে, যা *pró ও *-tn̥nós মিলে গঠিত, এবং সম্ভবত প্রাচীন গ্রিক προταινί ও লাতিন protinus-এর সঙ্গে সম্পর্কিত। বাইরে থেকে দেখলে সংস্কৃত শব্দটি প্র- ও -ত্ন-এ ভাগ করা যায়। প্রথাগত ব্যাখ্যায় এটি এসেছে *প্রগত্ন থেকে, অর্থাৎ ‘যা আগে চলে গেছে তার সম্পর্কিত’, যার মাঝের -গ- পরে লোপ পেয়েছে।"
+    }
+  },
+  "etymological_trajectories": [
+    {
+      "id": "TRAJ-PRATNA-PIE",
+      "status": "primary_valid",
+      "classification_label": {
+        "en": "From Proto-Indo-European *prot(n̥)nós",
+        "bn": "প্রত্ন-ইন্দো-ইউরোপীয় *prot(n̥)nós থেকে"
+      },
+      "confidence": {
+        "criteria": {
+          "phonological_regularity": "regular",
+          "attestation_status": "reconstructed_only",
+          "morphological_integrity": "standard_derivation",
+          "onomastic_precedent": true
+        },
+        "consensus_level": "majority_accepted"
+      },
+      "linguistic_phylum": "Indo-European -> Indo-Iranian -> Indo-Aryan",
+      "root_family": "*pró",
+      "root_family_gloss": {
+        "en": "forwards, before",
+        "bn": "সামনে, আগে"
+      },
+      "reconstructed_root": "*prot(n̥)nós",
+      "immediate_source": "Sanskrit প্রত্ন (pratná)",
+      "transmission_path": [
+        {
+          "stage_order": 1,
+          "language": "Proto-Indo-European",
+          "lang_iso": "ine-pro",
+          "script_iso": "Latn",
+          "form": "*prot(n̥)nós",
+          "parts": [
+            [
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*pró",
+                "gloss": "forwards, before",
+                "gloss_bn": "সামনে, আগে"
+              }
+            ],
+            [
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*-tn̥nós",
+                "gloss": "forms adjectives related to time",
+                "gloss_bn": "সময়বাচক বিশেষণ গঠন করে",
+                "parts": [
+                  [
+                    {
+                      "language": "Proto-Indo-European",
+                      "lang_iso": "ine-pro",
+                      "script_iso": "Latn",
+                      "form": "*ten-",
+                      "gloss": "to extend, stretch",
+                      "gloss_bn": "বিস্তৃত করা, প্রসারিত করা"
+                    }
+                  ],
+                  [
+                    {
+                      "language": "Proto-Indo-European",
+                      "lang_iso": "ine-pro",
+                      "script_iso": "Latn",
+                      "form": "*-nós",
+                      "gloss": "creates verbal adjectives from roots",
+                      "gloss_bn": "ধাতু থেকে কৃদন্ত বিশেষণ গঠন করে"
+                    }
+                  ]
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "stage_order": 2,
+          "language": "Vedic Sanskrit",
+          "lang_iso": "sa",
+          "script_iso": "Beng",
+          "form": "প্রত্ন",
+          "transliteration": "pratná",
+          "ipa": "/pɾɐt.nɐ́/",
+          "gloss": "ancient, old",
+          "gloss_bn": "প্রাচীন, পুরাতন"
+        },
+        {
+          "stage_order": 3,
+          "language": "Modern Standard Bengali",
+          "lang_iso": "bn",
+          "script_iso": "Beng",
+          "form": "প্রত্ন",
+          "transliteration": "Pratna",
+          "ipa": "/pɾot̪.no/",
+          "gloss": "ancient, old",
+          "gloss_bn": "প্রাচীন, পুরাতন"
+        }
+      ],
+      "cultural_prominence": "",
+      "caveat": {
+        "en": "The surface division of Sanskrit প্রত্ন into প্র- and -ত্ন matches the two Proto-Indo-European parts.",
+        "bn": "সংস্কৃত প্রত্ন-কে বাইরে থেকে প্র- ও -ত্ন-এ ভাগ করলে তা প্রত্ন-ইন্দো-ইউরোপীয় দুটি অংশের সঙ্গে মিলে যায়।"
+      }
+    },
+    {
+      "id": "TRAJ-PRATNA-TRADITIONAL",
+      "status": "traditional_analysis",
+      "classification_label": {
+        "en": "From *প্রগত্ন, with -গ- lost",
+        "bn": "*প্রগত্ন থেকে, -গ- লোপ পেয়ে"
+      },
+      "confidence": {
+        "criteria": {
+          "phonological_regularity": "irregular",
+          "attestation_status": "unattested",
+          "morphological_integrity": "corrupted_stem",
+          "onomastic_precedent": true
+        },
+        "consensus_level": "competing_hypotheses"
+      },
+      "linguistic_phylum": "Indo-European -> Indo-Iranian -> Indo-Aryan",
+      "root_family": "*gʷem-",
+      "root_family_gloss": {
+        "en": "to come, to step",
+        "bn": "আসা, পা ফেলা"
+      },
+      "reconstructed_root": "*প্রগত্ন",
+      "immediate_source": "Sanskrit *প্রগত্ন (*pragatna)",
+      "transmission_path": [
+        {
+          "stage_order": 1,
+          "language": "Sanskrit",
+          "lang_iso": "sa",
+          "script_iso": "Beng",
+          "form": "*প্রগত্ন",
+          "transliteration": "*pragatna",
+          "gloss": "relating to that which has gone before",
+          "gloss_bn": "যা আগে গত হয়েছে তার সম্পর্কিত",
+          "parts": [
+            [
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*pró",
+                "gloss": "toward, leading",
+                "gloss_bn": "অভিমুখে, অগ্রবর্তী"
+              },
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*pro-"
+              },
+              {
+                "language": "Proto-Indo-Iranian",
+                "lang_iso": "iir-pro",
+                "script_iso": "Latn",
+                "form": "*pra-"
+              },
+              {
+                "language": "Proto-Indo-Aryan",
+                "lang_iso": "inc-pro",
+                "script_iso": "Latn",
+                "form": "*pra-"
+              },
+              {
+                "language": "Sanskrit",
+                "lang_iso": "sa",
+                "script_iso": "Beng",
+                "form": "প্র-",
+                "transliteration": "pra-",
+                "gloss": "towards, forwards, pro-",
+                "gloss_bn": "অভিমুখে, সামনে, প্র-"
+              }
+            ],
+            [
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*gʷem-",
+                "gloss": "to come, to step",
+                "gloss_bn": "আসা, পা ফেলা"
+              },
+              {
+                "language": "Sanskrit",
+                "lang_iso": "sa",
+                "script_iso": "Beng",
+                "form": "গম্",
+                "transliteration": "gam",
+                "gloss": "to go, move, come",
+                "gloss_bn": "যাওয়া, চলা, আসা",
+                "root": true
+              },
+              {
+                "language": "Sanskrit",
+                "lang_iso": "sa",
+                "script_iso": "Beng",
+                "form": "-গ-",
+                "transliteration": "-ga-",
+                "lost": true
+              }
+            ],
+            [
+              {
+                "language": "Proto-Indo-European",
+                "lang_iso": "ine-pro",
+                "script_iso": "Latn",
+                "form": "*-tn̥nós",
+                "gloss": "forms adjectives related to time",
+                "gloss_bn": "সময়বাচক বিশেষণ গঠন করে",
+                "parts": [
+                  [
+                    {
+                      "language": "Proto-Indo-European",
+                      "lang_iso": "ine-pro",
+                      "script_iso": "Latn",
+                      "form": "*ten-",
+                      "gloss": "to extend, stretch",
+                      "gloss_bn": "বিস্তৃত করা, প্রসারিত করা"
+                    }
+                  ],
+                  [
+                    {
+                      "language": "Proto-Indo-European",
+                      "lang_iso": "ine-pro",
+                      "script_iso": "Latn",
+                      "form": "*-nós",
+                      "gloss": "creates verbal adjectives from roots",
+                      "gloss_bn": "ধাতু থেকে কৃদন্ত বিশেষণ গঠন করে"
+                    }
+                  ]
+                ]
+              },
+              {
+                "language": "Proto-Indo-Iranian",
+                "lang_iso": "iir-pro",
+                "script_iso": "Latn",
+                "form": "*-tanás"
+              },
+              {
+                "language": "Sanskrit",
+                "lang_iso": "sa",
+                "script_iso": "Beng",
+                "form": "-ত্ন",
+                "transliteration": "-tna",
+                "gloss": "forms adjectives related to time",
+                "gloss_bn": "সময়বাচক বিশেষণ গঠন করে"
+              }
+            ]
+          ]
+        },
+        {
+          "stage_order": 2,
+          "language": "Sanskrit",
+          "lang_iso": "sa",
+          "script_iso": "Beng",
+          "form": "প্রত্ন",
+          "transliteration": "pratná",
+          "gloss": "ancient, old",
+          "gloss_bn": "প্রাচীন, পুরাতন"
+        },
+        {
+          "stage_order": 3,
+          "language": "Modern Standard Bengali",
+          "lang_iso": "bn",
+          "script_iso": "Beng",
+          "form": "প্রত্ন",
+          "transliteration": "Pratna",
+          "ipa": "/pɾot̪.no/",
+          "gloss": "ancient, old",
+          "gloss_bn": "প্রাচীন, পুরাতন"
+        }
+      ],
+      "cultural_prominence": "",
+      "caveat": {
+        "en": "The form *প্রগত্ন isn't attested, and this explanation has to assume that the middle syllable simply disappeared.",
+        "bn": "*প্রগত্ন রূপটি কোথাও পাওয়া যায় না, এবং এই ব্যাখ্যায় ধরে নিতে হয় যে মাঝের দলটি স্রেফ হারিয়ে গেছে।"
+      }
+    }
+  ],
+  "pseudo_etymology": {
+    "summary": {
+      "en": "",
+      "bn": ""
+    },
+    "branches": []
+  },
+  "cognates_and_parallels": [
+    {
+      "lang": "grc",
+      "script": "Grek",
+      "term": "προταινί",
+      "transliteration": "protainí",
+      "meaning": "Possibly related",
+      "meaning_bn": "সম্ভবত সম্পর্কিত",
+      "relationship": "areal_parallel"
+    },
+    {
+      "lang": "la",
+      "script": "Latn",
+      "term": "protinus",
+      "meaning": "Immediately, forthwith; possibly related",
+      "meaning_bn": "তৎক্ষণাৎ, সঙ্গে সঙ্গে; সম্ভবত সম্পর্কিত",
+      "relationship": "areal_parallel"
+    }
+  ],
+  "notable_entities": [
+    {
+      "name": "Mehjabin Bhuiyan Protno",
+      "name_bn": "মেহজাবিন ভূঁইয়া প্রত্ন",
+      "epithet": "A drop in the ocean or an ocean in a drop",
+      "epithet_bn": "সাগরে এক বিন্দু অথবা এক বিন্দুতে সাগর",
+      "description": {
+        "en": "The o̐ne who inspired this project, and the o̐ne it's named after.",
+        "bn": "এই প্রকল্পের অনুপ্রেরণা, এবং যাঁর নামে এর নাম।"
+      }
+    }
+  ],
+  "has_satellites": {
+    "transliterations": true,
+    "translations": true
+  }
+}

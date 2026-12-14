@@ -1,0 +1,231 @@
+/* States of the 古 mark. See src/components/brand/AncientGlyph.tsx. */
+
+/*
+ * Writing: 古 is drawn one stroke at a time, in stroke order. Every stroke finishes before the
+ * next begins (0.12s each), the finished glyph holds, then it all fades and the cycle restarts.
+ */
+.glyph-stroke {
+  stroke-dasharray: 100;
+  animation-duration: 1.2s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+}
+
+@keyframes glyph-write-0 {
+  0%,
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  0.01% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  10%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes glyph-write-1 {
+  0%,
+  10% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  10.01% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  20%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes glyph-write-2 {
+  0%,
+  20% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  20.01% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  30%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes glyph-write-3 {
+  0%,
+  30% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  30.01% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  40%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes glyph-write-4 {
+  0%,
+  40% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  40.01% {
+    stroke-dashoffset: 100;
+    opacity: 1;
+  }
+  50%,
+  88% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  96%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+/*
+ * Searching: a magnifying glass. First the box grows into a lens much larger than the cross, its
+ * handle, staying a square and keeping its line weight. It grows from its top edge, so it stays
+ * joined to the cross. Only then does the whole mark move from spot to spot, pausing at each. It
+ * returns to its starting place before the box shrinks back.
+ */
+.glyph-lens {
+  animation: glyph-search-move 6s ease-in-out infinite;
+}
+
+.glyph-lens-glass {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: glyph-search-grow 6s ease-in-out infinite;
+}
+
+@keyframes glyph-search-grow {
+  0%,
+  100% {
+    transform: scale(1);
+    stroke-width: var(--glyph-stroke);
+  }
+  14%,
+  86% {
+    transform: scale(1.75);
+    stroke-width: calc(var(--glyph-stroke) / 1.75);
+  }
+}
+
+@keyframes glyph-search-move {
+  0%,
+  14%,
+  86%,
+  100% {
+    transform: translate(0, 0);
+  }
+  28%,
+  36% {
+    transform: translate(-22px, -7px);
+  }
+  50%,
+  58% {
+    transform: translate(20px, -13px);
+  }
+  72% {
+    transform: translate(-7px, 9px);
+  }
+}
+
+/* Without motion, these are simply the finished glyph. */
+@media (prefers-reduced-motion: reduce) {
+  .glyph-stroke {
+    animation-name: none !important;
+    stroke-dasharray: none;
+  }
+  .glyph-lens,
+  .glyph-lens-glass {
+    animation: none;
+  }
+}
+
+/* Stroke order (src/components/unicode/StrokePlayer.tsx): a stroke uncovered along its centre line. */
+.stroke-draw {
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  animation: stroke-draw 500ms linear forwards;
+}
+
+@keyframes stroke-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stroke-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* The character drawer (src/components/unicode/CharacterDrawer.tsx) rises from the bottom over a dimmed page. */
+.drawer-sheet {
+  animation: drawer-rise 220ms ease-out;
+}
+.drawer-backdrop {
+  animation: drawer-fade 220ms ease-out;
+}
+
+@keyframes drawer-rise {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes drawer-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer-sheet,
+  .drawer-backdrop {
+    animation: none;
+  }
+}

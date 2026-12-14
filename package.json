@@ -1,0 +1,44 @@
+{
+  "name": "pratna",
+  "version": "1.0.0",
+  "description": "প্রত্ন (Pratna)",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/build-search.mts --if-missing",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "stamp": "node scripts/stamp-entries.mts",
+    "unicode": "node scripts/build-unicode.mts",
+    "shastra": "node scripts/build-shastra.mts && npm run shastra-names",
+    "shastra-names": "node scripts/shastra-names.mts && npm run search-index",
+    "search-index": "node scripts/build-search.mts",
+    "pack": "node scripts/pack-shastra.mts",
+    "prebuild": "npm run search-index && npm run pack",
+    "pretest": "npm run stamp",
+    "test": "node --test \"src/lib/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "clsx": "^2.1.1",
+    "harfbuzzjs": "1.6.4",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.16",
+    "@types/node": "^22.13.9",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

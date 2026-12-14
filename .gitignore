@@ -1,0 +1,62 @@
+node_modules
+.next
+*.tsbuildinfo
+.env*
+
+# People's phone numbers, emails and payment IDs. Never commit these.
+# The slash keeps this to the top-level folder, not the form code in src/lib/submissions.
+/submissions/
+
+
+# Source data for scripts/build-unicode.mjs, copied from the Unicode Consortium and other sources.
+# Large, and only needed to rebuild public/unicode.
+# /vendor/
+
+# Book sources too large to keep in the repository: the Talmud's (about 207 MB; the Talmuds built from them are in
+# content/shastra, and a full build without them keeps those) and the Avesta's (about 424 MB, likewise). They
+# stay on disk for the build script.
+/assets/books/Jewish Canon/Talmud/
+/assets/books/Avesta/
+# Gilgameš: eBL's editions (about 65 MB, mostly their manuscripts' apparatus) and ETCSL's Sumerian poems.
+/assets/books/Gilgamesh/
+# Enūma eliš: eBL's edition (about 49 MB with its apparatus) and King's English of 1902.
+/assets/books/Enuma Elish/
+# Nāgārjuna's works from GRETIL, and the Mesopotamian wisdom texts (eBL's editions with their apparatus, ETCSL's).
+/assets/books/Nagarjuna/
+/assets/books/Mesopotamian Wisdom/
+# The Caryāpada: Bengali Wikisource's pages of Shastri's edition, with the scan of the book (30 MB).
+/assets/books/Caryapada/
+# The Bible's ancient versions (about 80 MB together): the Septuagint (Rahlfs, Swete, Brenton), the Samaritan Pentateuch,
+# the Targums, the Peshitta and the Vulgate. Each build keeps its work as built when its sources are missing.
+/assets/books/Septuagint/
+/assets/books/Samaritan Pentateuch/
+/assets/books/Targums/
+/assets/books/Peshitta/
+/assets/books/Vulgate/
+# The Geʿez Bible (Beta maṣāḥǝft's text by way of the IAM project, 27 MB) and the Buddhist Sanskrit texts of DSBC and
+# GRETIL as BuddhaNexus segmented them (88 MB), with DharmaNexus's catalogue of them.
+/assets/books/Geez Bible/
+/assets/books/Buddhist Sanskrit/
+# The Tipiṭaka's Mahāsaṅgīti text, variants and references from SuttaCentral (65 MB, 19,000 files).
+/assets/books/Tipitaka/SuttaCentral/
+# The Bengali translation (পবিত্র ত্রিপিটক), converted from the printed volumes, with an earlier alignment (186 MB).
+/assets/books/Tipitaka/Bengali/
+# Classical Persian poetry from Ganjoor's export (about 300 MB, mostly each poem's metadata), and the Dead Sea Scrolls
+# as the ETCBC's Text-Fabric files of Martin Abegg's transcriptions (160 MB).
+/assets/books/Classical Persian/
+/assets/books/Dead Sea Scrolls/
+# The Zohar, Zohar Chadash and Tikkunei Zohar, Sefaria's exports (36 MB).
+/assets/books/Zohar/
+# The Qurʾān's qirāʾāt: the King Fahd Complex's eight riwāyāt, quran-meta's āyah boundaries, nquran.com's notes on
+# the ten readings and Corpus Coranicum's variants (53 MB).
+/assets/books/Qiraat/
+# The hadith: fawazahmed0's hadith-api (eight Sunni collections, Arabic, English and Bengali), sunnah.com's bāb
+# headings and six more books' pages, the Four Books and Nahj al-Balāgha pulled out of ThaqalaynData by
+# shia/extract.mjs, a parallel Nahj al-Balāgha and Open-Hadith-Data's Musnad of Aḥmad (233 MB).
+/assets/books/Hadith/
+
+# প্রত্নশাস্ত্র's search index, built by `npm run build` (scripts/build-search.mts) from content/shastra.
+/content-search/
+# প্রত্নশাস্ত্র's chapters compressed for the live site, built by `npm run build` (scripts/pack-shastra.mts).
+/content-packed/
+

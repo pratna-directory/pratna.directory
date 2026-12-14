@@ -1,0 +1,503 @@
+@import "./ipa.css";
+
+@font-face {
+  font-family: "Doulos SIL";
+  src: url("/assets/fonts/scripts/DoulosSIL-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Script typography. Every --font-* variable is defined by next/font in src/app/layout.tsx.
+ */
+
+:root {
+  /* Without this a script class falls straight to the system font for anything outside its
+     own alphabet, which is how Bengali inside an Arabic-tagged string came out sans-serif. */
+  --font-fallbacks: var(--font-noto-serif), var(--font-bengali), var(--font-deva), var(--font-amiri),
+    var(--font-hebr), var(--font-grek), var(--font-copt), var(--font-phli), var(--font-egyp), serif;
+
+  --color-ground: #FDFCF7;
+  --color-ink: #1A1715;
+  --color-muted: #78716C;
+  --color-accent: #4B0101;
+  --color-stone-border: #E7E5E4;
+}
+
+.dark {
+  /* Navy, with the light theme's cream as the accent. The text is a cooler, softer cream, so the accent still
+     stands out from it, as the light theme's maroon does from its ink. */
+  --color-ground: #01014B;
+  --color-ink: #DCDBE6;
+  --color-muted: #B0B0C8;
+  --color-accent: #FDFCF7;
+  --color-stone-border: #23235F;
+  /* Tailwind's stone greys are warm, and muddy on navy: here each shade is the cream mixed into the navy, so the
+     lines and quieter text stay in the theme's two colours (see stoneOr in tailwind.config.ts). */
+  --stone-50: color-mix(in srgb, #FDFCF7 95%, #01014B);
+  --stone-100: color-mix(in srgb, #FDFCF7 90%, #01014B);
+  --stone-200: color-mix(in srgb, #FDFCF7 80%, #01014B);
+  --stone-300: color-mix(in srgb, #FDFCF7 70%, #01014B);
+  --stone-400: color-mix(in srgb, #FDFCF7 66%, #01014B);
+  --stone-500: color-mix(in srgb, #FDFCF7 50%, #01014B);
+  --stone-600: color-mix(in srgb, #FDFCF7 32%, #01014B);
+  --stone-700: color-mix(in srgb, #FDFCF7 21%, #01014B);
+  --stone-800: color-mix(in srgb, #FDFCF7 13%, #01014B);
+  --stone-900: color-mix(in srgb, #FDFCF7 8%, #01014B);
+  --stone-950: color-mix(in srgb, #FDFCF7 4%, #01014B);
+  color-scheme: dark;
+}
+
+/* The families the script stacks name (src/lib/fonts/onDemand.ts) and প্রত্নক্রম's Bengali display face. */
+:root {
+  --font-mong: "Noto Sans Mongolian";
+  --font-avst: "Noto Sans Avestan";
+  --font-xsux-na: var(--font-xsux);
+  --font-xsux-nb: var(--font-xsux);
+  --font-xsux-ob: var(--font-xsux);
+  --font-xsux-obm: var(--font-xsux);
+  --font-xsux-hit: var(--font-xsux);
+  --font-kfgqpc-hafs: var(--font-amiri);
+  --font-kfgqpc-shuba: var(--font-amiri);
+  --font-kfgqpc-warsh: var(--font-amiri);
+  --font-kfgqpc-qalun: var(--font-amiri);
+  --font-kfgqpc-duri: var(--font-amiri);
+  --font-kfgqpc-susi: var(--font-amiri);
+  --font-kfgqpc-bazzi: var(--font-amiri);
+  --font-kfgqpc-qunbul: var(--font-amiri);
+  --font-shokuntola: var(--font-bengali);
+}
+
+/*
+ * Special themes, which replace the theme for the whole screen, whichever one the reader chose, with exactly two
+ * colours. An entry page marks itself with data-special (its special_theme field), and leaving the page removes
+ * the mark, so nothing has to be undone.
+ */
+html:has([data-special="inverted"]) {
+  --special-ink: #FDFCF7;
+  --special-ground: #4B0101;
+}
+
+/* প্রত্নক্রম's under-construction page (src/components/krama/UnderConstruction.tsx). */
+html:has([data-special="construction"]) {
+  --special-ink: #FDFCF7;
+  --special-ground: #A50F15;
+}
+
+html:has([data-special]) {
+  --color-ground: var(--special-ground);
+  --color-ink: var(--special-ink);
+  --color-muted: var(--special-ink);
+  --color-accent: var(--special-ink);
+  --color-stone-border: var(--special-ink);
+  color-scheme: dark;
+  scrollbar-color: var(--special-ink) var(--special-ground);
+}
+
+html:has([data-special]) .theme-toggle {
+  display: none;
+}
+
+/* The footer's crayon swashes (Footer.tsx) are the same on every ground but the dark theme's navy, the inverted
+   theme's maroon and the under-construction red, where red sinks into the ground: there they're white, the same
+   strokes made white by their lightness. */
+.swashes {
+  background-image: url("/brand/three-swashes.svg");
+}
+html.dark .swashes,
+html:has([data-special="inverted"], [data-special="construction"]) .swashes {
+  background-image: url("/brand/three-swashes-white.svg");
+}
+
+/* প্রত্নশাস্ত্র: the paragraph a link points to, across every version. Plain rgba, since the stone colours are
+   variables that Tailwind's opacity modifiers can't tint. */
+.shastra-seg:target {
+  background-color: rgba(75, 1, 1, 0.06);
+}
+.dark .shastra-seg:target {
+  background-color: rgba(253, 252, 247, 0.08);
+}
+
+/* The homepage's day row while the reader is at the top (TodayPeek): a rise and a smaller bounce, then a rest, after
+   the first visit's opening has had its time. */
+@media (prefers-reduced-motion: no-preference) {
+  .today-peek {
+    animation: today-peek 3.2s cubic-bezier(0.3, 0.7, 0.4, 1) 2.5s infinite both;
+  }
+}
+@keyframes today-peek {
+  0%, 55%, 100% { transform: translateY(0); }
+  14% { transform: translateY(-22px); }
+  28% { transform: translateY(0); }
+  38% { transform: translateY(-7px); }
+  46% { transform: translateY(0); }
+}
+
+/* প্রত্নশাস্ত্র's খিল label: padding that centres the letters' ink in the box (see KhilaTag). */
+.khila-tag {
+  padding-top: 0.5em;
+  padding-bottom: 0.1em;
+}
+html[data-lang="en"] .khila-tag {
+  padding-top: 0.3em;
+}
+
+/* The meters' own colours and empty tracks would otherwise be a third colour or vanish. */
+html:has([data-special]) .meter-fill {
+  background-color: var(--color-accent);
+}
+
+html:has([data-special]) .meter-track {
+  box-shadow: inset 0 0 0 1px var(--color-ink);
+}
+
+/* Browsers draw these with greys of their own, so they're drawn here instead. */
+html:has([data-special]) input:is([type="radio"], [type="checkbox"]) {
+  appearance: none;
+  display: inline-grid;
+  place-content: center;
+  width: 1em;
+  height: 1em;
+  margin: 0;
+  flex-shrink: 0;
+  border: 1px solid var(--color-ink);
+  background-color: transparent;
+}
+
+html:has([data-special]) input[type="radio"] {
+  border-radius: 50%;
+}
+
+html:has([data-special]) input[type="radio"]:checked {
+  background-color: var(--color-ink);
+  box-shadow: inset 0 0 0 2px var(--color-ground);
+}
+
+html:has([data-special]) input[type="checkbox"]:checked {
+  background-color: var(--color-ink);
+}
+
+html:has([data-special]) input[type="checkbox"]:checked::before {
+  content: "";
+  width: 0.7em;
+  height: 0.7em;
+  background-color: var(--color-ground);
+  clip-path: polygon(14% 44%, 0 58%, 40% 100%, 100% 22%, 86% 8%, 38% 70%);
+}
+
+/* Opacity would mix the two colours into a third. */
+html:has([data-special]) :is(a, button):hover {
+  opacity: 1;
+}
+
+html:has([data-special]) button:disabled {
+  opacity: 1;
+  background-color: transparent;
+  color: var(--color-ink);
+  box-shadow: inset 0 0 0 1px var(--color-ink);
+}
+
+.entry-dialog::backdrop {
+  background-color: rgb(0 0 0 / 0.5);
+}
+
+html:has([data-special]) .entry-dialog::backdrop {
+  background-color: var(--color-ground);
+}
+
+html:has(.entry-dialog[open]) {
+  overflow: hidden;
+}
+
+/* No browser-synthesised bold anywhere: it smears Bengali conjuncts. */
+html {
+  font-synthesis-weight: none;
+  accent-color: var(--color-accent);
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-ground);
+}
+
+/* Inputs show focus through their border instead. */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-newsreader), var(--font-fallbacks);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tiro Bangla and Shokuntola are 400 only. This holds even if a bold utility slips onto Bengali text. */
+.font-bengali,
+.font-shokuntola,
+.script-beng {
+  font-weight: 400 !important;
+  font-synthesis: none;
+}
+
+/* Language toggle: each mode shows one language. */
+html[data-lang="en"] .lang-bn,
+html:not([data-lang="en"]) .lang-en {
+  display: none;
+}
+
+/* প্রত্নক্রম's events in both languages at once (ParallelToggle): each text with its twin under it, set off and muted,
+   so where the two differ shows. */
+html[data-reading="parallel"] .parallel {
+  display: flex;
+  flex-direction: column;
+}
+html[data-reading="parallel"] .parallel > :is(.lang-bn, .lang-en) {
+  display: block;
+}
+html[data-reading="parallel"]:not([data-lang="en"]) .parallel > .lang-en,
+html[data-reading="parallel"][data-lang="en"] .parallel > .lang-bn {
+  order: 1;
+  margin-top: 0.5rem;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 2px solid var(--color-stone-border);
+  color: var(--color-muted);
+}
+
+/* Entry pages: Simple or Detailed. */
+html:not([data-view="simple"]) .view-simple,
+html[data-view="simple"] .view-detailed {
+  display: none;
+}
+
+/* Bengali ('bn' / 'Beng') */
+.script-beng {
+  font-family: var(--font-bengali), var(--font-fallbacks);
+  line-height: 1.6;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+/* Latin ('en' / 'Latn') */
+.script-latn {
+  font-family: var(--font-newsreader), var(--font-fallbacks);
+  letter-spacing: -0.01em;
+  font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+}
+
+/* IPA, everywhere */
+.script-ipa {
+  font-family: var(--font-ipa), var(--font-fallbacks);
+}
+
+/* Russian and other Cyrillic ('ru' / 'Cyrl') */
+.script-cyrl {
+  font-family: var(--font-noto-serif), var(--font-fallbacks);
+  line-height: 1.6;
+}
+
+/* Scripts whose font comes from ON_DEMAND_FONTS in src/lib/fonts/onDemand.ts. */
+.script-ondemand {
+  line-height: 1.7;
+}
+
+/* A root, such as Arabic س-م-ر or Sanskrit √gam: boxed, so it reads as a root and not a word.
+   Mixed from the accent colour, so it follows the theme and entries' special themes. */
+.root-form {
+  border: 1px solid color-mix(in srgb, var(--color-accent) 60%, transparent);
+  border-radius: 0;
+  padding-inline: 0.35em;
+}
+
+/* One letter of a Semitic root, such as the س of س-م-ر: a cell of its own in place of the hyphens.
+   The cells sit flush, sharing their borders, like a row of table cells, with square corners. */
+.root-letter {
+  min-width: 1.5em;
+  justify-content: center;
+  padding-inline: 0.25em;
+}
+.root-letter + .root-letter {
+  margin-inline-start: -1px;
+}
+
+/* Each cell stands taller than it is wide, with room above and below the letter for Arabic's tall
+   strokes and descenders, without the full height Arabic and Hebrew words get for their vowel marks. */
+.root-letter > bdi {
+  line-height: 2 !important;
+  padding-block: 0 !important;
+}
+
+/* Traditional Mongolian runs top to bottom, in columns from left to right. A word stands upright on
+   the line beside horizontal text, as on Wiktionary. */
+.script-vertical {
+  writing-mode: vertical-lr;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Persian and Urdu Nastaliq ('fa', 'ur' / 'Aran').
+   line-height 2.4 and block padding keep the diagonal cascades from clipping. */
+.script-aran {
+  font-family: var(--font-gulzar), var(--font-fallbacks);
+  direction: rtl;
+  text-align: right;
+  line-height: 2.4 !important;
+  padding-block: 0.35em !important;
+  display: inline-block;
+  font-feature-settings: "calt" 1, "liga" 1 !important;
+  unicode-bidi: isolate;
+}
+
+/* Classical Arabic Naskh ('ar' / 'Arab') */
+.script-arab {
+  font-family: var(--font-amiri), var(--font-fallbacks);
+  direction: rtl;
+  text-align: right;
+  line-height: 1.9 !important;
+  display: inline-block;
+  font-feature-settings: "mark" 1, "mkmk" 1, "liga" 1, "calt" 1 !important;
+  unicode-bidi: isolate;
+}
+
+/* Sanskrit, Prakrit, Hindi ('sa', 'pi', 'pra', 'hi' / 'Deva') */
+.script-deva {
+  font-family: var(--font-deva), var(--font-fallbacks);
+  line-height: 1.7;
+  font-feature-settings: "blwf" 1, "abvf" 1, "pstf" 1, "liga" 1, "kern" 1;
+}
+
+/* Hebrew and Aramaic ('he', 'hbo', 'arc' / 'Hebr') */
+.script-hebr {
+  font-family: var(--font-hebr), var(--font-fallbacks);
+  direction: rtl;
+  text-align: right;
+  line-height: 1.8;
+  font-feature-settings: "mark" 1, "liga" 1;
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+
+/* Coptic ('cop' / 'Copt') */
+.script-copt {
+  font-family: var(--font-copt), var(--font-fallbacks);
+  line-height: 1.6;
+}
+
+/* Middle Persian ('pal' / 'Phli') */
+.script-phli {
+  font-family: var(--font-phli), var(--font-fallbacks);
+  direction: rtl;
+  text-align: right;
+  line-height: 1.8;
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+
+/* Ancient Egyptian ('egy' / 'Egyp') */
+.script-egyp {
+  font-family: var(--font-egyp), var(--font-fallbacks);
+  line-height: 1.6;
+  font-feature-settings: "liga" 1, "calt" 1;
+  font-size: 1.15em;
+  vertical-align: middle;
+}
+
+/* Greek ('grc', 'el' / 'Grek') */
+.script-grek {
+  font-family: var(--font-grek), var(--font-fallbacks);
+  line-height: 1.6;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+/* Moving between the faces' pages (src/lib/faceTransition.ts): the homepage's name and search glide between the
+   middle of the homepage and the top of the index or library, which slides up from below as it comes, and back
+   down as it goes. The rest of the page crossfades quickly. */
+::view-transition-group(face-hero) {
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+::view-transition-new(face-panel) {
+  animation: face-panel-in 460ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+::view-transition-old(face-panel) {
+  animation: face-panel-out 260ms cubic-bezier(0.4, 0, 1, 1) both;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 240ms;
+}
+@keyframes face-panel-in {
+  from {
+    transform: translateY(45vh);
+    opacity: 0;
+  }
+}
+@keyframes face-panel-out {
+  to {
+    transform: translateY(35vh);
+    opacity: 0;
+  }
+}
+
+/* The homepage's name (HomeLogotype): প্রত্ন, set in to stay centred (its own <style> says how far for each tab),
+   and the chosen pillar's ending, fading and rising into place as FaceLogotype's do. */
+.home-logo .home-word {
+  transition: transform 480ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.home-logo .home-ending {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 360ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 480ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.home-logo[data-tab="kosha"] [data-ending="kosha"],
+.home-logo[data-tab="shastra"] [data-ending="shastra"],
+.home-logo[data-tab="krama"] [data-ending="krama"],
+.home-logo[data-tab="lipi"] [data-ending="lipi"] {
+  opacity: 1;
+  transform: none;
+  transition-delay: 120ms, 0ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-logo .home-word,
+  .home-logo .home-ending {
+    transition: none;
+  }
+}
+
+/* The homepage's opening (IntroReveal), once a visit: the head's script marks <html> with data-intro before the
+   first paint, so the screen opens on the ground, as if inside 古's box. The script then pulls back out of the box
+   to the whole mark in the middle, which flies to its place in the top bar as the page shows under it; the bar's
+   own mark waits hidden till then. Should the script never run, both give way after a few seconds. */
+#intro {
+  display: none;
+}
+html[data-intro] #intro {
+  display: block;
+  animation: intro-give-way 0s 6s forwards;
+}
+html[data-intro] .brand-default {
+  visibility: hidden;
+  animation: intro-mark-back 0s 6s forwards;
+}
+@keyframes intro-give-way {
+  to {
+    visibility: hidden;
+  }
+}
+@keyframes intro-mark-back {
+  to {
+    visibility: visible;
+  }
+}
+

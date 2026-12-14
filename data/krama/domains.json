@@ -1,0 +1,57 @@
+[
+  {
+    "id": "polity_law",
+    "label": {
+      "en": "Polity & Law",
+      "bn": "রাষ্ট্র ও আইন"
+    },
+    "short": {
+      "en": "POLITY & LAW",
+      "bn": "রাষ্ট্র ও আইন"
+    }
+  },
+  {
+    "id": "conflict_society",
+    "label": {
+      "en": "Conflict & Society",
+      "bn": "সংঘাত ও সমাজ"
+    },
+    "short": {
+      "en": "CONFLICT",
+      "bn": "সংঘাত ও সমাজ"
+    }
+  },
+  {
+    "id": "economy_infrastructure",
+    "label": {
+      "en": "Economy & Infrastructure",
+      "bn": "অর্থনীতি ও অবকাঠামো"
+    },
+    "short": {
+      "en": "ECONOMY",
+      "bn": "অর্থনীতি"
+    }
+  },
+  {
+    "id": "ecology_health",
+    "label": {
+      "en": "Ecology & Public Health",
+      "bn": "পরিবেশ ও জনস্বাস্থ্য"
+    },
+    "short": {
+      "en": "ECOLOGY",
+      "bn": "পরিবেশ"
+    }
+  },
+  {
+    "id": "culture_thought",
+    "label": {
+      "en": "Culture & Knowledge",
+      "bn": "সংস্কৃতি ও জ্ঞান"
+    },
+    "short": {
+      "en": "CULTURE",
+      "bn": "সংস্কৃতি"
+    }
+  }
+]

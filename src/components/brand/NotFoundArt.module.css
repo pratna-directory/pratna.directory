@@ -1,0 +1,61 @@
+/* The 404 page's duck (NotFoundArt.tsx): its layers stacked, each a mask in the text's colour. */
+.duck {
+  position: relative;
+  aspect-ratio: 1654 / 788;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+
+/* The bird rides the water: a slow rise and fall, tipping a little as it goes. */
+.bird {
+  transform-origin: 50% 85%;
+  animation: bob 3.4s ease-in-out infinite;
+}
+
+/* The three strokes of water drift to and fro, each at its own pace, so the bird seems to be moving along. */
+.waveLeft {
+  animation: drift 4.2s ease-in-out infinite;
+}
+.waveMiddle {
+  animation: drift 3.6s ease-in-out -1.2s infinite reverse;
+}
+.waveRight {
+  animation: drift 4.8s ease-in-out -2.4s infinite;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-1.6%) rotate(-0.8deg);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateX(-1.4%);
+  }
+  50% {
+    transform: translateX(1.4%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bird,
+  .waveLeft,
+  .waveMiddle,
+  .waveRight {
+    animation: none;
+  }
+}

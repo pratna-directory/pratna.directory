@@ -1,0 +1,116 @@
+{
+  "sections": {
+    "definitions": {
+      "bn": "অর্থ",
+      "en": "Definitions"
+    },
+    "etymology": {
+      "bn": "ব্যুৎপত্তি",
+      "en": "Etymology"
+    },
+    "sound_alikes": {
+      "bn": "ধ্বনিসদৃশ শব্দ",
+      "en": "Sound-alikes"
+    },
+    "false_etymologies": {
+      "bn": "ভুয়া ব্যুৎপত্তি",
+      "en": "False etymologies"
+    },
+    "attestations": {
+      "bn": "উদ্ধৃতি",
+      "en": "Attestations"
+    },
+    "details": {
+      "bn": "বিস্তারিত",
+      "en": "Details"
+    },
+    "phonetic_profile": {
+      "bn": "ধ্বনি-বিবরণ",
+      "en": "Phonetic profile"
+    },
+    "variants_usage": {
+      "bn": "রূপভেদ ও ব্যবহার",
+      "en": "Variants and usage"
+    },
+    "transliteration": {
+      "bn": "লিপ্যন্তর",
+      "en": "Transliteration"
+    },
+    "translation": {
+      "bn": "অনুবাদ",
+      "en": "Translation"
+    },
+    "cognates": {
+      "bn": "সমজাতীয় শব্দ",
+      "en": "Cognates and parallels"
+    },
+    "notable_bearers": {
+      "bn": "উল্লেখযোগ্য নামধারী",
+      "en": "Notable bearers"
+    },
+    "characters": {
+      "bn": "অক্ষর ধরে ধরে",
+      "en": "Character by character"
+    }
+  },
+  "simple_view": {
+    "meaning": {
+      "bn": "অর্থ",
+      "en": "Meaning"
+    },
+    "about": {
+      "bn": "নামটি কেমন",
+      "en": "About the name"
+    },
+    "origin": {
+      "bn": "কোথা থেকে এসেছে",
+      "en": "Where it comes from"
+    },
+    "sound_alikes": {
+      "bn": "অন্য ভাষায় একই রকম শোনায়",
+      "en": "Sounds like, in other languages"
+    },
+    "myths": {
+      "bn": "ভুল ধারণা",
+      "en": "Common myths"
+    },
+    "bearers": {
+      "bn": "এই নামে পরিচিত",
+      "en": "Known bearers"
+    }
+  },
+  "headword": {
+    "variants": {
+      "bn": "রূপভেদ",
+      "en": "Variants"
+    },
+    "confused_with": {
+      "bn": "গুলিয়ে যেতে পারে",
+      "en": "Can be confused with"
+    }
+  },
+  "trees": {
+    "word_history": {
+      "bn": "শব্দটির নিজের পথ",
+      "en": "The word's own history"
+    },
+    "claimed_path": {
+      "bn": "দাবি করা পথ",
+      "en": "The path claimed"
+    },
+    "root": {
+      "bn": "ধাতু",
+      "en": "root"
+    }
+  },
+  "badges": {
+    "literal": {
+      "bn": "আক্ষরিক",
+      "en": "Literal"
+    },
+    "earliest": {
+      "bn": "প্রাচীনতম",
+      "en": "Earliest"
+    }
+  }
+}

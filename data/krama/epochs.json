@@ -1,0 +1,202 @@
+[
+  {
+    "id": "prehistoric-bengal",
+    "startYear": -20000,
+    "endYear": -600,
+    "title": {
+      "en": "Prehistoric Bengal",
+      "bn": "প্রাগৈতিহাসিক বাংলা"
+    },
+    "period": {
+      "en": "to c. 600 BCE",
+      "bn": "আনু. ৬০০ খ্রিস্টপূর্বাব্দ পর্যন্ত"
+    },
+    "evidence": {
+      "basis": "archaeological",
+      "text": {
+        "en": "Fossil-wood lithics, Upper Pleistocene tool strata (Madhupur / Barind)",
+        "bn": "জীবাশ্ম-কাষ্ঠের প্রত্নপ্রস্তর ও প্লাইস্টোসিন কর্দম স্তর (মধুপুর-বরেন্দ্র)"
+      }
+    }
+  },
+  {
+    "id": "early-historic-antiquity",
+    "startYear": -600,
+    "endYear": 300,
+    "title": {
+      "en": "Early Historic Antiquity",
+      "bn": "আদি ঐতিহাসিক পর্ব"
+    },
+    "period": {
+      "en": "c. 600 BCE – 300 CE",
+      "bn": "আনু. খ্রিস্টপূর্ব ৬০০ – ৩০০ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archaeological",
+      "text": {
+        "en": "Northern Black Polished Ware (NBPW), punch-marked silver coins & Mahasthan Brahmi epigraphy",
+        "bn": "উত্তর ভারতীয় কৃষ্ণ মসৃণ মৃৎপাত্র (NBPW), ছাপাঙ্কিত রৌপ্যমুদ্রা ও মহাস্থান ব্রাহ্মী লিপি"
+      }
+    }
+  },
+  {
+    "id": "gupta-regional-polities",
+    "startYear": 300,
+    "endYear": 750,
+    "title": {
+      "en": "Gupta & Regional Polities",
+      "bn": "গুপ্ত ও সমসাময়িক রাজ্যসমূহ"
+    },
+    "period": {
+      "en": "c. 300 – 750 CE",
+      "bn": "আনু. ৩০০ – ৭৫০ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archaeological",
+      "text": {
+        "en": "Copperplate land-sale charters (Pundravardhana), Sasanka gold dinars & Karnasuvarna seals",
+        "bn": "পুণ্ড্রবর্ধন তাম্রশাসন, শশাঙ্কের স্বর্ণ দিনার ও কর্ণসুবর্ণ সিলমোহর"
+      }
+    }
+  },
+  {
+    "id": "pala-empire",
+    "startYear": 750,
+    "endYear": 1095,
+    "title": {
+      "en": "Pala Empire",
+      "bn": "পাল যুগ"
+    },
+    "period": {
+      "en": "c. 750 – 1161 CE",
+      "bn": "আনু. ৭৫০ – ১১৬১ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archaeological",
+      "text": {
+        "en": "Imperial copperplate charters (Khalimpur, Badal), terracotta relief plaques & monastic seals (Paharpur)",
+        "bn": "রাজকীয় তাম্রশাসন (খালিমপুর, বাদাল), পোড়ামাটির ফলকচিত্র ও পাহাড়পুর মহাবিহার সিলমোহর"
+      }
+    }
+  },
+  {
+    "id": "sena-eastern-dynasties",
+    "startYear": 1095,
+    "endYear": 1204,
+    "title": {
+      "en": "Sena & Eastern Dynasties",
+      "bn": "সেন ও পূর্ববঙ্গীয় রাজ্যসমূহ"
+    },
+    "period": {
+      "en": "c. 1095 – 1205 CE",
+      "bn": "আনু. ১০৯৫ – ১২০৫ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archaeological",
+      "text": {
+        "en": "Deopara basalt prashasti, royal copperplate land grants & Chandra-Varman copper charters",
+        "bn": "দেওপাড়া প্রস্তর প্রশস্তি, সেন তাম্রশাসন ও চন্দ্র-বর্মণ রাজকীয় সনদ"
+      }
+    }
+  },
+  {
+    "id": "bengal-sultanate",
+    "startYear": 1204,
+    "endYear": 1576,
+    "title": {
+      "en": "Bengal Sultanate",
+      "bn": "বাংলার সালতানাত"
+    },
+    "period": {
+      "en": "1204 – 1576 CE",
+      "bn": "১২০৪ – ১৫৭৬ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "numismatic-epigraphic",
+      "text": {
+        "en": "Standardized silver tanka coin hoards, mint town inscriptions & Gaur brick architecture",
+        "bn": "মানসম্মত রৌপ্য তনকা ভাণ্ডার, টাঁকশাল শিলালিপি ও গৌড়ের স্থাপত্য"
+      }
+    }
+  },
+  {
+    "id": "mughal-nizamat",
+    "startYear": 1576,
+    "endYear": 1757,
+    "title": {
+      "en": "Mughal Rule & Nizamat",
+      "bn": "মুঘল সুবাহ ও নিজামত"
+    },
+    "period": {
+      "en": "1576 – 1757 CE",
+      "bn": "১৫৭৬ – ১৭৫৭ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archival",
+      "text": {
+        "en": "Imperial farmans, Subah revenue dastur registers & Dhaka river fortress installations",
+        "bn": "রাজকীয় ফরমান, সুবাহ রাজস্ব দস্তুর খতিয়ান ও নদী দুর্গ"
+      }
+    }
+  },
+  {
+    "id": "colonial-bengal",
+    "startYear": 1757,
+    "endYear": 1947,
+    "title": {
+      "en": "Colonial Bengal",
+      "bn": "ঔপনিবেশিক যুগ"
+    },
+    "period": {
+      "en": "1757 – 1947 CE",
+      "bn": "১৭৫৭ – ১৯৪৭ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archival",
+      "text": {
+        "en": "East India Company revenue consultations, parliamentary statutes, famine commission reports & boundary gazettes",
+        "bn": "বোর্ড অব রেভিনিউ কার্যবিবরণী, সংসদীয় আইন, দুর্ভিক্ষ তদন্ত কমিশন নথি ও গেজেট"
+      }
+    }
+  },
+  {
+    "id": "east-pakistan",
+    "startYear": 1947,
+    "endYear": 1971,
+    "title": {
+      "en": "East Pakistan",
+      "bn": "পূর্ব পাকিস্তান পর্ব"
+    },
+    "period": {
+      "en": "1947 – 1971 CE",
+      "bn": "১৯৪৭ – ১৯৭১ খ্রিস্টাব্দ"
+    },
+    "evidence": {
+      "basis": "archival",
+      "text": {
+        "en": "East Bengal Legislative Assembly Hansards, Radcliffe Boundary Award, official gazetted acts & inquiry findings",
+        "bn": "পূর্ববঙ্গ আইনসভা কার্যবিবরণী, র‍্যাডক্লিফ রোয়েদাদ, সরকারি গেজেট ও তদন্ত প্রতিবেদন"
+      }
+    }
+  },
+  {
+    "id": "republic-bangladesh",
+    "startYear": 1971,
+    "endYear": 2030,
+    "title": {
+      "en": "Republic of Bangladesh",
+      "bn": "গণপ্রজাতন্ত্রী বাংলাদেশ"
+    },
+    "period": {
+      "en": "1971 – Present",
+      "bn": "১৯৭১ – বর্তমান"
+    },
+    "evidence": {
+      "basis": "archival",
+      "text": {
+        "en": "Bangladesh Extraordinary Gazettes, Parliamentary Acts, Proclamations of Independence & Supreme Court Law Reports",
+        "bn": "বাংলাদেশ গেজেট অতিরিক্ত সংখ্যা, জাতীয় সংসদ আইন, স্বাধীনতার ঘোষণাপত্র ও সুপ্রিম কোর্ট রিপোর্ট"
+      }
+    }
+  }
+]

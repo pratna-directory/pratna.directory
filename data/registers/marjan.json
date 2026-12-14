@@ -1,0 +1,360 @@
+{
+  "slug": "marjan",
+  "status": "draft",
+  "editorial": {
+    "created_at": "2026-11-07T12:00:00Z",
+    "updated_at": "2026-12-14T20:38:10Z",
+    "version": "1.0.4",
+    "content_hash": "d875c38ccf30117c",
+    "editorial_notes": "Written with Marjana to test links between entries. The etymology of مرجان and μαργαρίτης follows Beekes 2010, who gives the Proto-Iranian step. Quran text and English from alquran.cloud (Saheeh International)."
+  },
+  "headword": {
+    "target_script": {
+      "text": "মারজান",
+      "transliteration": "Mārjān"
+    },
+    "latin_script": "Marjan",
+    "source_script": {
+      "text": "مَرْجَان",
+      "lang": "ar",
+      "script": "Arab",
+      "transliteration": "marjān"
+    },
+    "part_of_speech": "proper_noun",
+    "name_usage": {
+      "kind": "name",
+      "positions": [
+        "first"
+      ]
+    },
+    "grammatical_number": "singular",
+    "gender_usage": {
+      "primary": "epicene",
+      "tendency": "Persian uses it as a female name, while baby-name sites list it for both girls and boys. How it divides in Bengali hasn't been measured.",
+      "tendency_bn": "ফারসিতে এটি মেয়েদের নাম, যদিও শিশুর নামের ওয়েবসাইটগুলো একে ছেলে ও মেয়ে দুজনের নাম হিসেবেই দেয়। বাংলায় কার নামে কতটা, তা মাপা হয়নি।",
+      "distribution": {
+        "masculine": "",
+        "feminine": ""
+      }
+    },
+    "orthography": {
+      "canonical_bn": "মারজান",
+      "variants": [],
+      "common_misspellings": [
+        "মার্জান"
+      ],
+      "latin_spellings": [
+        "Marjaan"
+      ]
+    }
+  },
+  "phonetics": {
+    "target": {
+      "ipa": "/maɾ.d͡ʒan/",
+      "stress": "primary_initial"
+    },
+    "source": {
+      "ipa": "/mar.d͡ʒaːn/",
+      "stress": "ultimate"
+    }
+  },
+  "semantics": {
+    "primary_domain": "Sea & Jewels",
+    "categories": [
+      "Jewels",
+      "Sea"
+    ],
+    "tags": {
+      "en": [
+        "pearl",
+        "coral",
+        "jewel",
+        "sea"
+      ],
+      "bn": [
+        "মুক্তা",
+        "প্রবাল",
+        "রত্ন",
+        "সমুদ্র"
+      ]
+    },
+    "mood": {
+      "en": [],
+      "bn": []
+    }
+  },
+  "definitions": {
+    "bn": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "ছোট ছোট মুক্তা।",
+          "context": "আরবিতে সমষ্টিবাচক বিশেষ্য।"
+        },
+        {
+          "sense_id": 2,
+          "gloss": "প্রবাল।",
+          "context": "ফারসি ও উসমানীয় তুর্কিতে শব্দটির অর্থ এটিই।"
+        }
+      ],
+      "cultural_note": "কুরআনের সূরা আর-রহমানে সমুদ্র থেকে পাওয়া সম্পদ এবং জান্নাতের সৌন্দর্যের উপমা হিসেবে শব্দটি এসেছে। ফারসিতে এটি মেয়েদের নামও।"
+    },
+    "en": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "Small pearls.",
+          "context": "A collective noun in Arabic."
+        },
+        {
+          "sense_id": 2,
+          "gloss": "Coral.",
+          "context": "The word's meaning in Persian and Ottoman Turkish."
+        }
+      ],
+      "cultural_note": "The word appears in Surah Ar-Rahman of the Quran, among the treasures of the sea and in a comparison describing the beauty of paradise. In Persian it's also a female name."
+    }
+  },
+  "attestations": [
+    {
+      "id": "ATT-MARJAN-01",
+      "type": "quranic",
+      "source": {
+        "title": "Quran",
+        "title_bn": "কুরআন",
+        "reference": "Surah Ar-Rahman 55:22",
+        "reference_bn": "সূরা আর-রহমান ৫৫:২২",
+        "century_ce": "ca. 650 CE",
+        "shastra": "quran/55#22"
+      },
+      "original_script": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "lang": "ar",
+      "script": "Arab",
+      "transliteration": "yakhruju minhumā l-luʾluʾu wa-l-marjān",
+      "translations": {
+        "bn": "উভয় থেকে বের হয় মুক্তা ও প্রবাল।",
+        "en": "From both of them emerge pearl and coral."
+      },
+      "lexicographical_comment": "English: Saheeh International.",
+      "lexicographical_comment_bn": "ইংরেজি অনুবাদ: সহীহ ইন্টারন্যাশনাল।"
+    },
+    {
+      "id": "ATT-MARJAN-02",
+      "type": "quranic",
+      "source": {
+        "title": "Quran",
+        "title_bn": "কুরআন",
+        "reference": "Surah Ar-Rahman 55:58",
+        "reference_bn": "সূরা আর-রহমান ৫৫:৫৮",
+        "century_ce": "ca. 650 CE",
+        "shastra": "quran/55#58"
+      },
+      "original_script": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+      "lang": "ar",
+      "script": "Arab",
+      "transliteration": "ka-annahunna l-yāqūtu wa-l-marjān",
+      "translations": {
+        "bn": "তারা যেন পদ্মরাগ ও প্রবাল।",
+        "en": "As if they were rubies and coral."
+      },
+      "lexicographical_comment": "English: Saheeh International.",
+      "lexicographical_comment_bn": "ইংরেজি অনুবাদ: সহীহ ইন্টারন্যাশনাল।"
+    }
+  ],
+  "convergence_type": "monogenetic",
+  "editorial_verdict": {
+    "primary_trajectory_id": "TRAJ-MARJAN-MAIN",
+    "summary": {
+      "en": "From Arabic مَرْجَان (marjān), “small pearls, coral”, which came through Classical Syriac ܡܪܰܓܳܢ (margān, “pearl-like”) from Ancient Greek μαργαρίτης (margarítēs, “pearl”), itself borrowed from Indo-Iranian. Its feminine form is the name Marjana.",
+      "bn": "আরবি مَرْجَان (মারজান, ‘ছোট মুক্তা, প্রবাল’) থেকে। শব্দটি প্রাচীন গ্রিক μαργαρίτης (‘মুক্তা’) থেকে ধ্রুপদী সিরীয় ܡܪܰܓܳܢ (‘মুক্তাসদৃশ’) হয়ে আরবিতে আসে, আর গ্রিকে এসেছিল ইন্দো-ইরানীয় উৎস থেকে। এর স্ত্রীরূপ মারজানা নামটি।"
+    }
+  },
+  "etymological_trajectories": [
+    {
+      "id": "TRAJ-MARJAN-MAIN",
+      "status": "primary_valid",
+      "classification_label": {
+        "en": "Arabic, through Syriac and Greek",
+        "bn": "সিরীয় ও গ্রিক হয়ে আরবি থেকে"
+      },
+      "confidence": {
+        "criteria": {
+          "phonological_regularity": "conditioned_shift",
+          "attestation_status": "classical_textual",
+          "morphological_integrity": "analogical_extension",
+          "onomastic_precedent": true
+        },
+        "consensus_level": "majority_accepted"
+      },
+      "linguistic_phylum": "Indo-European -> Indo-Iranian -> Iranian",
+      "root_family": "*mr̥gáh",
+      "root_family_gloss": {
+        "en": "bird",
+        "bn": "পাখি"
+      },
+      "reconstructed_root": "*mŕ̥ga-ahri-ita-",
+      "reconstructed_root_gloss": {
+        "en": "oyster",
+        "bn": "ঝিনুক"
+      },
+      "immediate_source": "Arabic مَرْجَان (marjān)",
+      "transmission_path": [
+        {
+          "stage_order": 1,
+          "language": "Proto-Iranian",
+          "lang_iso": "ira-pro",
+          "script_iso": "Latn",
+          "form": "*mŕ̥ga-ahri-ita-",
+          "gloss": "oyster, literally “born from the shell of a bird” (a suggestion by Beekes)",
+          "gloss_bn": "ঝিনুক, আক্ষরিক অর্থে “পাখির খোলস থেকে জন্মানো” (বেকেসের প্রস্তাব)"
+        },
+        {
+          "stage_order": 2,
+          "language": "Ancient Greek",
+          "lang_iso": "grc",
+          "script_iso": "Grek",
+          "form": "μαργαρίτης",
+          "transliteration": "margarítēs",
+          "gloss": "pearl",
+          "gloss_bn": "মুক্তা",
+          "uncertain_link": true
+        },
+        {
+          "stage_order": 3,
+          "language": "Classical Syriac",
+          "lang_iso": "syc",
+          "script_iso": "Syrc",
+          "form": "ܡܰܪܓܳܢܺܝܬܳܐ",
+          "transliteration": "margānīṯā",
+          "gloss": "pearl",
+          "gloss_bn": "মুক্তা"
+        },
+        {
+          "stage_order": 4,
+          "language": "Classical Syriac",
+          "lang_iso": "syc",
+          "script_iso": "Syrc",
+          "form": "ܡܪܰܓܳܢ",
+          "transliteration": "margān",
+          "gloss": "pearl-like",
+          "gloss_bn": "মুক্তার মতো"
+        },
+        {
+          "stage_order": 5,
+          "language": "Arabic",
+          "lang_iso": "ar",
+          "script_iso": "Arab",
+          "form": "مَرْجَان",
+          "transliteration": "marjān",
+          "ipa": "/mar.d͡ʒaːn/",
+          "gloss": "small pearls, coral",
+          "gloss_bn": "ছোট মুক্তা, প্রবাল"
+        },
+        {
+          "stage_order": 6,
+          "language": "Modern Standard Bengali",
+          "lang_iso": "bn",
+          "script_iso": "Beng",
+          "form": "মারজান",
+          "transliteration": "Mārjān",
+          "ipa": "/maɾ.d͡ʒan/"
+        }
+      ],
+      "cultural_prominence": "",
+      "caveat": {
+        "en": "The step before Greek is uncertain. Beekes suggests Proto-Iranian *mŕ̥ga-ahri-ita-, which would relate the word to *mr̥gáh, “bird”, but this is only a possibility.",
+        "bn": "গ্রিকের আগের ধাপটি অনিশ্চিত। বিকস প্রত্ন-ইরানীয় *mŕ̥ga-ahri-ita- রূপটির কথা বলেন, যা ঠিক হলে শব্দটি *mr̥gáh (‘পাখি’) শব্দের সঙ্গে সম্পর্কিত, তবে এটি কেবল একটি সম্ভাবনা।"
+      }
+    }
+  ],
+  "sound_alikes": [
+    {
+      "language": "Sanskrit",
+      "lang": "sa",
+      "script": "Beng",
+      "forms": [
+        {
+          "text": "মার্জন",
+          "transliteration": "mārjana"
+        }
+      ],
+      "gloss": {
+        "en": "wiping, cleansing, purifying",
+        "bn": "মোছা, পরিষ্কার করা, শুদ্ধ করা"
+      },
+      "match": "near",
+      "note": {
+        "en": "From the Sanskrit root mṛj. It's where the meaning “purification” on some baby-name sites comes from, but it's unrelated to the Arabic word.",
+        "bn": "সংস্কৃত ‘মৃজ্’ ধাতু থেকে। কিছু নামের ওয়েবসাইটে দেওয়া ‘শুদ্ধিকরণ’ অর্থটি এখান থেকেই আসে, তবে আরবি শব্দটির সঙ্গে এর সম্পর্ক নেই।"
+      }
+    }
+  ],
+  "pseudo_etymology": {
+    "summary": {
+      "en": "",
+      "bn": ""
+    },
+    "branches": []
+  },
+  "cognates_and_parallels": [
+    {
+      "lang": "ae",
+      "script": "Avst",
+      "term": "𐬨𐬆𐬭𐬆𐬖𐬀",
+      "transliteration": "mərəγa",
+      "meaning": "Bird, if Beekes's suggestion is right",
+      "meaning_bn": "পাখি, বেকেসের প্রস্তাব ঠিক হলে",
+      "relationship": "direct_cognate"
+    },
+    {
+      "lang": "bn",
+      "script": "Beng",
+      "term": "মুরগী",
+      "transliteration": "murgī",
+      "meaning": "Hen, through Persian مرغ, if Beekes's suggestion is right",
+      "meaning_bn": "মুরগি, ফারসি مرغ-এর মধ্য দিয়ে, বেকেসের প্রস্তাব ঠিক হলে",
+      "relationship": "direct_cognate"
+    },
+    {
+      "lang": "fa",
+      "script": "Aran",
+      "term": "مرجان",
+      "transliteration": "marjân",
+      "meaning": "Coral; also a female name",
+      "meaning_bn": "প্রবাল; মেয়েদের নামও",
+      "relationship": "historical_loan"
+    },
+    {
+      "lang": "ota",
+      "script": "Arab",
+      "term": "مرجان",
+      "transliteration": "mercan",
+      "meaning": "Coral",
+      "meaning_bn": "প্রবাল",
+      "relationship": "historical_loan"
+    },
+    {
+      "lang": "la",
+      "script": "Latn",
+      "term": "margarīta",
+      "meaning": "Pearl, from the same Greek word",
+      "meaning_bn": "মুক্তা, একই গ্রিক শব্দ থেকে",
+      "relationship": "historical_loan"
+    }
+  ],
+  "notable_entities": [
+    {
+      "name": "Marjane Satrapi",
+      "name_bn": "মারজান সাত্রাপি",
+      "era": "1969–",
+      "description": {
+        "en": "Iranian-French comic book author and film director, best known for Persepolis. Her name in Persian is مرجان.",
+        "bn": "ইরানি-ফরাসি কমিক বই লেখক ও চলচ্চিত্র পরিচালক, ‘পার্সেপোলিস’-এর জন্য সবচেয়ে পরিচিত। ফারসিতে তাঁর নাম مرجان।"
+      }
+    }
+  ],
+  "has_satellites": {
+    "transliterations": false,
+    "translations": false
+  }
+}

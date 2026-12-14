@@ -1,0 +1,52 @@
+{
+  "slug": "pratna",
+  "title": "Onomastic Transliteration Satellite: Pratna (প্রত্ন)",
+  "last_updated": "2026-11-07T12:00:00Z",
+  "representations": [
+    {
+      "script_iso": "Beng",
+      "language_name": "Bengali",
+      "representation": "প্রত্ন",
+      "transliteration_standard": "ISO 15919",
+      "romanized": "Pratna",
+      "ipa": "/pɾot̪.no/",
+      "script_direction": "ltr"
+    },
+    {
+      "script_iso": "Deva",
+      "language_name": "Hindi",
+      "representation": "प्रत्न",
+      "transliteration_standard": "IAST",
+      "romanized": "Pratna",
+      "ipa": "/pɾət̪.nə/",
+      "script_direction": "ltr"
+    },
+    {
+      "script_iso": "Aran",
+      "language_name": "Urdu",
+      "representation": "پرتن",
+      "transliteration_standard": "DMG",
+      "romanized": "Pratna",
+      "ipa": "/pɾət̪.nə/",
+      "script_direction": "rtl"
+    },
+    {
+      "script_iso": "Cyrl",
+      "language_name": "Russian",
+      "representation": "Пратна",
+      "transliteration_standard": "ISO 9",
+      "romanized": "Pratna",
+      "ipa": "/ˈprat.nə/",
+      "script_direction": "ltr"
+    },
+    {
+      "script_iso": "Jpan",
+      "language_name": "Japanese",
+      "representation": "プラトナ",
+      "transliteration_standard": "Hepburn",
+      "romanized": "Puratona",
+      "ipa": "/pɯ.ɾa.to.na/",
+      "script_direction": "ltr"
+    }
+  ]
+}

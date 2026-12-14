@@ -1,0 +1,428 @@
+{
+  "slug": "",
+  "status": "",
+  "special_theme": "",
+  "published": true,
+  "editorial": {
+    "created_at": "",
+    "updated_at": "",
+    "version": "",
+    "content_hash": "",
+    "editorial_notes": ""
+  },
+  "headword": {
+    "target_script": {
+      "text": "",
+      "transliteration": ""
+    },
+    "latin_script": "",
+    "source_script": {
+      "text": "",
+      "lang": "",
+      "script": "",
+      "transliteration": ""
+    },
+    "part_of_speech": "",
+    "name_usage": {
+      "kind": "",
+      "positions": [
+        ""
+      ],
+      "note": {
+        "en": "",
+        "bn": ""
+      }
+    },
+    "grammatical_number": "",
+    "gender_usage": {
+      "primary": "",
+      "tendency": "",
+      "tendency_bn": "",
+      "distribution": {
+        "masculine": "",
+        "feminine": "",
+        "neuter": ""
+      }
+    },
+    "orthography": {
+      "canonical_bn": "",
+      "variants": [
+        {
+          "text": "",
+          "type": "",
+          "script": "",
+          "note": "",
+          "note_bn": ""
+        }
+      ],
+      "confused_with": [
+        {
+          "text": "",
+          "entry_slug": "",
+          "note": {
+            "en": "",
+            "bn": ""
+          }
+        }
+      ],
+      "common_misspellings": [
+        ""
+      ],
+      "latin_spellings": [
+        ""
+      ]
+    }
+  },
+  "phonetics": {
+    "target": {
+      "ipa": "",
+      "stress": ""
+    },
+    "source": {
+      "ipa": "",
+      "stress": ""
+    }
+  },
+  "semantics": {
+    "primary_domain": "",
+    "categories": [
+      ""
+    ],
+    "tags": {
+      "en": [
+        ""
+      ],
+      "bn": [
+        ""
+      ]
+    },
+    "mood": {
+      "en": [
+        ""
+      ],
+      "bn": [
+        ""
+      ]
+    }
+  },
+  "definitions": {
+    "bn": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "",
+          "context": "",
+          "literal": false
+        }
+      ],
+      "cultural_note": ""
+    },
+    "en": {
+      "lexical": [
+        {
+          "sense_id": 1,
+          "gloss": "",
+          "context": "",
+          "literal": false
+        }
+      ],
+      "cultural_note": ""
+    }
+  },
+  "attestations": [
+    {
+      "id": "",
+      "type": "",
+      "source": {
+        "title": "",
+        "title_bn": "",
+        "author": "",
+        "author_bn": "",
+        "reference": "",
+        "reference_bn": "",
+        "century_ce": "",
+        "shastra": ""
+      },
+      "original_script": "",
+      "lang": "",
+      "script": "",
+      "transliteration": "",
+      "translations": {
+        "bn": "",
+        "en": ""
+      },
+      "lexicographical_comment": "",
+      "lexicographical_comment_bn": "",
+      "earliest": false
+    }
+  ],
+  "convergence_type": "",
+  "editorial_verdict": {
+    "primary_trajectory_id": "",
+    "summary": {
+      "en": "",
+      "bn": ""
+    }
+  },
+  "etymological_trajectories": [
+    {
+      "id": "",
+      "status": "",
+      "classification_label": {
+        "en": "",
+        "bn": ""
+      },
+      "confidence": {
+        "criteria": {
+          "phonological_regularity": "",
+          "attestation_status": "",
+          "morphological_integrity": "",
+          "onomastic_precedent": false
+        },
+        "consensus_level": ""
+      },
+      "linguistic_phylum": "",
+      "root_family": "",
+      "root_family_gloss": {
+        "en": "",
+        "bn": ""
+      },
+      "reconstructed_root": "",
+      "reconstructed_root_gloss": {
+        "en": "",
+        "bn": ""
+      },
+      "immediate_source": "",
+      "transmission_path": [
+        {
+          "stage_order": 1,
+          "language": "",
+          "lang_iso": "",
+          "script_iso": "",
+          "form": "",
+          "transliteration": "",
+          "ipa": "",
+          "period": "",
+          "gloss": "",
+          "gloss_bn": "",
+          "linked_entry": "",
+          "uncertain_link": false,
+          "root": false,
+          "parts": [
+            [
+              {
+                "language": "",
+                "lang_iso": "",
+                "script_iso": "",
+                "form": "",
+                "transliteration": "",
+                "ipa": "",
+                "gloss": "",
+                "gloss_bn": "",
+                "uncertain_link": false,
+                "lost": false,
+                "root": false
+              }
+            ]
+          ],
+          "paleographic_detail": {
+            "tla_lemma_id": "",
+            "gardiner_codes": [
+              ""
+            ],
+            "mdc_string": "",
+            "coptic_reflex": "",
+            "notes": "",
+            "notes_bn": ""
+          }
+        }
+      ],
+      "cultural_prominence": "",
+      "caveat": {
+        "en": "",
+        "bn": ""
+      }
+    }
+  ],
+  "sound_alikes": [
+    {
+      "language": "",
+      "lang": "",
+      "script": "",
+      "forms": [
+        {
+          "text": "",
+          "transliteration": ""
+        }
+      ],
+      "gloss": {
+        "en": "",
+        "bn": ""
+      },
+      "match": "",
+      "note": {
+        "en": "",
+        "bn": ""
+      },
+      "transmission_path": [
+        {
+          "stage_order": 1,
+          "language": "",
+          "lang_iso": "",
+          "script_iso": "",
+          "form": "",
+          "transliteration": "",
+          "ipa": "",
+          "period": "",
+          "gloss": "",
+          "gloss_bn": "",
+          "linked_entry": "",
+          "uncertain_link": false,
+          "root": false,
+          "parts": [
+            [
+              {
+                "language": "",
+                "lang_iso": "",
+                "script_iso": "",
+                "form": "",
+                "transliteration": "",
+                "ipa": "",
+                "gloss": "",
+                "gloss_bn": "",
+                "uncertain_link": false,
+                "lost": false,
+                "root": false
+              }
+            ]
+          ],
+          "paleographic_detail": {
+            "tla_lemma_id": "",
+            "gardiner_codes": [
+              ""
+            ],
+            "mdc_string": "",
+            "coptic_reflex": "",
+            "notes": "",
+            "notes_bn": ""
+          }
+        }
+      ]
+    }
+  ],
+  "pseudo_etymology": {
+    "summary": {
+      "en": "",
+      "bn": ""
+    },
+    "branches": [
+      {
+        "status": "",
+        "forms": [
+          {
+            "text": "",
+            "transliteration": ""
+          }
+        ],
+        "gloss": {
+          "en": "",
+          "bn": ""
+        },
+        "lang": "",
+        "script": "",
+        "claimed_link": {
+          "en": "",
+          "bn": ""
+        },
+        "verdict": {
+          "en": "",
+          "bn": ""
+        },
+        "transmission_path": [
+          {
+            "stage_order": 1,
+            "language": "",
+            "lang_iso": "",
+            "script_iso": "",
+            "form": "",
+            "transliteration": "",
+            "ipa": "",
+            "period": "",
+            "gloss": "",
+            "gloss_bn": "",
+            "linked_entry": "",
+            "uncertain_link": false,
+            "root": false,
+            "parts": [
+              [
+                {
+                  "language": "",
+                  "lang_iso": "",
+                  "script_iso": "",
+                  "form": "",
+                  "transliteration": "",
+                  "ipa": "",
+                  "gloss": "",
+                  "gloss_bn": "",
+                  "uncertain_link": false,
+                  "lost": false,
+                  "root": false
+                }
+              ]
+            ],
+            "paleographic_detail": {
+              "tla_lemma_id": "",
+              "gardiner_codes": [
+                ""
+              ],
+              "mdc_string": "",
+              "coptic_reflex": "",
+              "notes": "",
+              "notes_bn": ""
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "cognate_families": [
+    {
+      "id": "",
+      "label": {
+        "en": "",
+        "bn": ""
+      }
+    }
+  ],
+  "cognates_and_parallels": [
+    {
+      "family": "",
+      "name_bn": "",
+      "entry_slug": "",
+      "lang": "",
+      "script": "",
+      "term": "",
+      "transliteration": "",
+      "meaning": "",
+      "meaning_bn": "",
+      "relationship": ""
+    }
+  ],
+  "notable_entities": [
+    {
+      "name": "",
+      "name_bn": "",
+      "epithet": "",
+      "epithet_bn": "",
+      "era": "",
+      "description": {
+        "en": "",
+        "bn": ""
+      }
+    }
+  ],
+  "has_satellites": {
+    "transliterations": false,
+    "translations": false
+  }
+}

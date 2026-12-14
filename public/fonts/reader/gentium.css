@@ -1,0 +1,5 @@
+/* Built by scripts/build-reader-fonts.py from assets/fonts. */
+@font-face { font-family: "pk-gentium"; src: url("/fonts/reader/gentium-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "pk-gentium"; src: url("/fonts/reader/gentium-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "pk-gentium"; src: url("/fonts/reader/gentium-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "pk-gentium"; src: url("/fonts/reader/gentium-700i.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }

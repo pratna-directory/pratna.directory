@@ -1,0 +1,126 @@
+{
+  "slug": "pratna",
+  "headword": "প্রত্ন (Pratna)",
+  "gloss": {
+    "en": "Ancient, old",
+    "bn": "প্রাচীন, পুরাতন"
+  },
+  "last_updated": "2026-11-07T12:00:00Z",
+  "families": [
+    {
+      "family_name": "Indo-European (Indo-Aryan)",
+      "family_code": "iir-ia",
+      "languages": [
+        {
+          "lang_iso": "sa",
+          "lang_name": "Classical Sanskrit",
+          "script_iso": "Beng",
+          "script_direction": "ltr",
+          "terms": [
+            {
+              "term": "প্রাচীন",
+              "romanization": "prācīna",
+              "literal_meaning": "Ancient, former",
+              "literal_meaning_bn": "প্রাচীন, পূর্বতন",
+              "type": "semantic_equivalent"
+            }
+          ]
+        },
+        {
+          "lang_iso": "hi",
+          "lang_name": "Hindi",
+          "script_iso": "Deva",
+          "script_direction": "ltr",
+          "terms": [
+            {
+              "term": "प्राचीन",
+              "romanization": "prācīn",
+              "literal_meaning": "Ancient",
+              "literal_meaning_bn": "প্রাচীন",
+              "type": "semantic_equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_name": "Indo-European (Hellenic, Germanic & Romance)",
+      "family_code": "ine-w",
+      "languages": [
+        {
+          "lang_iso": "en",
+          "lang_name": "English",
+          "script_iso": "Latn",
+          "script_direction": "ltr",
+          "terms": [
+            {
+              "term": "ancient",
+              "type": "semantic_equivalent"
+            },
+            {
+              "term": "old",
+              "type": "semantic_equivalent"
+            }
+          ]
+        },
+        {
+          "lang_iso": "grc",
+          "lang_name": "Ancient Greek",
+          "script_iso": "Grek",
+          "script_direction": "ltr",
+          "terms": [
+            {
+              "term": "ἀρχαῖος",
+              "romanization": "arkhaîos",
+              "literal_meaning": "Ancient, from the beginning",
+              "literal_meaning_bn": "প্রাচীন, আদি থেকে",
+              "type": "semantic_equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_name": "Afroasiatic (Semitic)",
+      "family_code": "afa-sem",
+      "languages": [
+        {
+          "lang_iso": "ar",
+          "lang_name": "Arabic",
+          "script_iso": "Arab",
+          "script_direction": "rtl",
+          "terms": [
+            {
+              "term": "قَدِيم",
+              "romanization": "qadīm",
+              "literal_meaning": "Ancient, old",
+              "literal_meaning_bn": "প্রাচীন, পুরাতন",
+              "type": "semantic_equivalent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family_name": "Sino-Tibetan",
+      "family_code": "sit",
+      "languages": [
+        {
+          "lang_iso": "zh",
+          "lang_name": "Standard Mandarin",
+          "script_iso": "Hans",
+          "script_direction": "ltr",
+          "terms": [
+            {
+              "term": "古",
+              "romanization": "gǔ",
+              "literal_meaning": "Ancient, the mark in this site's logo",
+              "literal_meaning_bn": "প্রাচীন, এই সাইটের লোগোর চিহ্ন",
+              "type": "semantic_equivalent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

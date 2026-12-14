@@ -1,0 +1,3 @@
+/* Built by scripts/build-reader-fonts.py from assets/fonts. */
+@font-face { font-family: "pk-cmu-typewriter-variable"; src: url("/fonts/reader/cmu-typewriter-variable-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "pk-cmu-typewriter-variable"; src: url("/fonts/reader/cmu-typewriter-variable-400i.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }

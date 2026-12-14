@@ -1,0 +1,842 @@
+{
+  "page": {
+    "title": { "bn": "ইউনিকোড", "en": "Unicode" },
+    "map_tab": { "bn": "ক্যারেক্টার ম্যাপ", "en": "All characters" },
+    "han_tab": { "bn": "হান অক্ষর", "en": "Han characters" },
+    "inspect_tab": { "bn": "ইন্সপেক্টর", "en": "Inspector" },
+    "inspect_intro": {
+      "bn": "যেকোনো টেক্সট লিখুন বা পেস্ট করুন: এটি কোন কোন ইউনিকোড ক্যারেক্টারে তৈরি, একে একে দেখা যাবে, চোখে না পড়া ক্যারেক্টারও। কোনো ক্যারেক্টারে চাপলে নিচ থেকে তার বিবরণ খোলে।",
+      "en": "Type or paste any text to see the Unicode characters it's made of, one by one, including the ones you can't see. Choose a character for its details, which open from the bottom."
+    },
+    "map_intro": {
+      "bn": "ইউনিকোড {version}-এর প্রতিটি ক্যারেক্টার, ব্লক ধরে ধরে: তার নেম, ক্যাটাগরি, স্ক্রিপ্ট, কোন ভার্শনে যুক্ত হয়েছে, আর কোডে কীভাবে লেখা হয়। প্রতিটি স্ক্রিপ্ট এখানে সেই ফন্টেই দেখায়, যেটি এই অভিধানের ভুক্তিতে ব্যবহৃত হয়।",
+      "en": "Every character in Unicode {version}, block by block: its name, category, script, the version that added it, and how to write it in code. Each script shows in the same font the dictionary's entries use."
+    },
+    "han_intro": {
+      "bn": "চাইনিজ ও জাপানিজ লেখার হান ক্যারেক্টার, কাংসি ডিকশনারির ২১৪টি র‍্যাডিক্যাল ধরে, আর HSK, TOCFL, জোয়ো ও JLPT-র লেভেল ধরে: প্রতিটির রিডিং, মিনিং, স্ট্রাকচার, ভোকাবুলারি আর স্ট্রোক অর্ডার। ফ্ল্যাশকার্ডে শেখা যায়; প্রোগ্রেস এই ব্রাউজারেই থাকে।",
+      "en": "The characters of Chinese and Japanese writing, by the Kangxi dictionary's 214 radicals and by the levels of HSK, TOCFL, Jōyō and JLPT: each one's readings, meanings, parts, words and stroke order. Study them as flash cards; your progress stays in this browser."
+    },
+    "credits_link": { "bn": "ডেটার সোর্স ও লাইসেন্স", "en": "Data sources and licences" },
+    "loading": { "bn": "লোড হচ্ছে…", "en": "Loading…" },
+    "load_failed": { "bn": "ইউনিকোড ডেটা লোড হলো না। পরে আবার চেষ্টা করুন।", "en": "The Unicode data couldn't be loaded. Try again later." },
+    "open_in_map": { "bn": "ক্যারেক্টার ম্যাপে দেখুন →", "en": "Open in the Unicode map →" },
+    "copy": { "bn": "কপি", "en": "Copy" },
+    "copied": { "bn": "কপি হয়েছে", "en": "Copied" },
+    "close": { "bn": "বন্ধ করুন", "en": "Close" },
+    "bijoy_tab": { "bn": "বিজয় ⇄ ইউনিকোড", "en": "Bijoy ⇄ Unicode" },
+    "bijoy_intro": {
+      "bn": "বিজয়ে (সুতন্বী এমজে-র মতো এমজে ফন্টে) লেখা থেকে ইউনিকোড, আর ইউনিকোড থেকে বিজয়। বিজয় অক্ষর রাখে যেভাবে আঁকা হয়, ইউনিকোড রাখে যেভাবে পড়া হয়: তাই ই-কার, এ-কার, রেফ আর যুক্তাক্ষর জায়গা বদলায়। লেখা এই ব্রাউজারেই থাকে, কোথাও পাঠানো হয় না।",
+      "en": "Text in Bijoy (SutonnyMJ and the other MJ fonts) to Unicode, and Unicode to Bijoy. Bijoy stores letters in the order they're drawn, Unicode in the order they're read, so i-kar, e-kar, reph and conjuncts change places. The text stays in this browser; nothing is sent anywhere."
+    },
+    "cuneify_tab": { "bn": "কীলকলিপি", "en": "Cuneiform" },
+    "cuneify_intro": {
+      "bn": "প্রতিলিপি থেকে কীলকলিপি, আর কীলকলিপি থেকে প্রতিলিপি। প্রথমটা প্রায় নির্ভুল: u, u₂, u₃-এর মতো নম্বরসহ প্রতিটা পাঠ একটাই চিহ্ন বোঝায়। উল্টোটা আন্দাজ: একটা চিহ্ন অনেকভাবে পড়া যায়, তাই সবচেয়ে সম্ভাব্য পাঠটা আগে আসে, বাকিগুলো থেকে বেছে নেওয়া যায়। চিহ্নের নামও পাশে থাকে, ওটা কখনো ভুল হয় না।",
+      "en": "Transliteration to cuneiform, and cuneiform to transliteration. The first is close to certain: a reading with its index (u, u₂, u₃) names one sign. The second is a guess: a sign has many readings, so each sign's commonest comes first, the others can be chosen, and the signs' names, which are never wrong, stand beside them."
+    }
+  },
+
+  "map": {
+    "plane": {
+      "bn": "প্লেন", "en": "Plane",
+      "about": {
+        "bn": "ইউনিকোডের ১৭টি প্লেনের একটি, প্রতিটিতে ৬৫,৫৩৬টি কোড পয়েন্ট। প্রায় সব প্রচলিত স্ক্রিপ্ট প্লেন ০-তে (Basic Multilingual Plane); প্রাচীন স্ক্রিপ্ট, ইমোজি আর বিরল হান ক্যারেক্টার ওপরের প্লেনগুলোতে।",
+        "en": "One of Unicode's 17 planes of 65,536 code points each. Nearly every living script is in plane 0, the Basic Multilingual Plane; ancient scripts, emoji and rare Han characters are in the planes above."
+      }
+    },
+    "block": {
+      "bn": "ব্লক", "en": "Block",
+      "about": {
+        "bn": "পাশাপাশি কোড পয়েন্টের একটি নামযুক্ত পরিসর, সাধারণত একটি স্ক্রিপ্ট বা বিষয়ের জন্য, যেমন Bengali (U+0980–U+09FF)।",
+        "en": "A named run of consecutive code points, usually for one script or purpose, such as Bengali (U+0980–U+09FF)."
+      }
+    },
+    "no_block": { "bn": "কোনো ব্লকে নেই", "en": "No block" },
+    "previous_block": { "bn": "আগের ব্লক", "en": "Previous block" },
+    "previous_256": { "bn": "আগের ২৫৬টি", "en": "Previous 256" },
+    "next_256": { "bn": "পরের ২৫৬টি", "en": "Next 256" },
+    "next_block": { "bn": "পরের ব্লক", "en": "Next block" },
+    "search_placeholder": { "bn": "নেম, ক্যারেক্টার বা U+0995 দিয়ে সার্চ", "en": "Search by name, character or U+0995" },
+    "search_label": { "bn": "ক্যারেক্টার সার্চ", "en": "Find a character" },
+    "added_in": {
+      "bn": "ভার্শন", "en": "Added in",
+      "about": {
+        "bn": "ইউনিকোডের যে ভার্শনে ক্যারেক্টারটি প্রথম যুক্ত হয়েছে (Age)। ম্যাপে একটি ভার্শন বেছে নিলে বাকিগুলো ঝাপসা হয়ে যায়।",
+        "en": "The Unicode version that first added the character (its Age). Picking a version in the map dims the rest."
+      }
+    },
+    "any_version": { "bn": "সব ভার্শন", "en": "any version" },
+    "added_in_version": { "bn": "ইউনিকোড {version}-এ যুক্ত", "en": "Added in Unicode {version}" },
+    "searching": { "bn": "সার্চ চলছে…", "en": "Searching…" },
+    "nothing_found": { "bn": "কিছু পাওয়া যায়নি", "en": "Nothing found" },
+    "grid_hint": {
+      "bn": "অ্যারো কী দিয়ে এক ক্যারেক্টার থেকে আরেক ক্যারেক্টারে যাওয়া যায়। ফাঁকা ঘর মানে সেখানে এখনো কোনো ক্যারেক্টার নেই।",
+      "en": "Arrow keys move between characters. A blank cell has no character yet."
+    }
+  },
+
+  "status": {
+    "unassigned": { "bn": "আনঅ্যাসাইনড: এখনো কোনো ক্যারেক্টার দেওয়া হয়নি", "en": "Unassigned" },
+    "noncharacter": {
+      "bn": "নন-ক্যারেক্টার: কখনো কোনো ক্যারেক্টার পাবে না", "en": "Noncharacter: never assigned to a character",
+      "about": {
+        "bn": "৬৬টি কোড পয়েন্ট, যেমন U+FFFE ও U+FFFF, যা কখনো কোনো ক্যারেক্টার পাবে না; প্রোগ্রাম নিজেদের ভেতরের কাজে এগুলো ব্যবহার করে।",
+        "en": "66 code points, such as U+FFFE and U+FFFF, that will never be given a character; programs use them for their own internal purposes."
+      }
+    },
+    "private_use": {
+      "bn": "প্রাইভেট ইউজ", "en": "Private use",
+      "about": {
+        "bn": "যে কোড পয়েন্টের অর্থ ইউনিকোড ঠিক করে না: ফন্ট বা প্রোগ্রাম নিজেদের মতো ব্যবহার করে, যেমন ConScript-এর কাল্পনিক স্ক্রিপ্ট।",
+        "en": "Code points whose meaning Unicode leaves open, for fonts and programs to use as they agree, such as ConScript's invented scripts."
+      }
+    },
+    "surrogate": {
+      "bn": "সারোগেট (UTF-16-এর জন্য রিজার্ভড)", "en": "Surrogate (reserved for UTF-16)",
+      "about": {
+        "bn": "U+D800–U+DFFF: এগুলো ক্যারেক্টার নয়, UTF-16-এ ওপরের প্লেনের ক্যারেক্টার লেখার জন্য জোড়ায় জোড়ায় ব্যবহৃত হয়।",
+        "en": "U+D800–U+DFFF: not characters, but halves that UTF-16 pairs up to write characters from the upper planes."
+      }
+    }
+  },
+
+  "properties": {
+    "code_point": {
+      "bn": "কোড পয়েন্ট", "en": "Code point",
+      "about": {
+        "bn": "ক্যারেক্টারের নম্বর, হেক্সাডেসিমালে U+ দিয়ে লেখা, যেমন ক = U+0995।",
+        "en": "The character's number, written in hexadecimal after U+, such as U+0995 for ক."
+      }
+    },
+    "name": {
+      "bn": "নেম", "en": "Name",
+      "about": {
+        "bn": "ইউনিকোডের দেওয়া স্থায়ী ইংরেজি নাম, যেমন BENGALI LETTER KA। একবার দেওয়া হলে নাম আর বদলায় না, ভুল হলেও; ভুল শুধরে দেয় ফর্মাল অ্যালিয়াস।",
+        "en": "The permanent English name Unicode gives it, such as BENGALI LETTER KA. A name never changes once given, even when it's wrong; a formal alias corrects it."
+      }
+    },
+    "decimal": { "bn": "ডেসিমাল", "en": "Decimal", "about": { "bn": "কোড পয়েন্টটি দশমিক সংখ্যায়।", "en": "The code point as a decimal number." } },
+    "block": { "bn": "ব্লক", "en": "Block" },
+    "plane": { "bn": "প্লেন", "en": "Plane" },
+    "script": {
+      "bn": "স্ক্রিপ্ট", "en": "Script",
+      "about": {
+        "bn": "ক্যারেক্টারটি যে লেখার পদ্ধতির, তার ISO 15924 কোডসহ, যেমন Bengali (Beng)। কয়েকটি স্ক্রিপ্টে চলা ক্যারেক্টার, যেমন দাঁড়ি বা অঙ্ক, Common; আর আগের ক্যারেক্টারের স্ক্রিপ্ট নেওয়া চিহ্ন Inherited।",
+        "en": "The writing system the character belongs to, with its ISO 15924 code, such as Bengali (Beng). Characters shared by several scripts, such as the danda or digits, are Common; marks that take the script of the character before them are Inherited."
+      }
+    },
+    "category": {
+      "bn": "ক্যাটাগরি", "en": "Category",
+      "about": {
+        "bn": "জেনারেল ক্যাটাগরি: লেটার (Lo, Lu…), মার্ক (Mn, Mc), নাম্বার (Nd), পাংচুয়েশন (Po), সিম্বল (So), সেপারেটর (Zs) বা কন্ট্রোল ও ফরম্যাট (Cc, Cf)।",
+        "en": "The General Category: a letter (Lo, Lu…), mark (Mn, Mc), number (Nd), punctuation (Po), symbol (So), separator (Zs), or control and format (Cc, Cf)."
+      }
+    },
+    "bidi": {
+      "bn": "বাইডাই ক্লাস", "en": "Bidi class",
+      "about": {
+        "bn": "বাঁ-থেকে-ডান আর ডান-থেকে-বাঁ লেখা একসাথে থাকলে ক্যারেক্টারটি কোন দিকে বসে: Left To Right (বাংলা, ইংরেজি), Right To Left (হিব্রু), Arabic Letter, নিউট্রাল ইত্যাদি।",
+        "en": "Which way the character runs when left-to-right and right-to-left text mix: Left To Right (Bengali, English), Right To Left (Hebrew), Arabic Letter, neutral and others."
+      }
+    },
+    "combining": {
+      "bn": "কম্বাইনিং ক্লাস", "en": "Combining class",
+      "about": {
+        "bn": "একই ক্যারেক্টারে কয়েকটি মার্ক বসলে সেগুলোর ক্রম: ০ মানে মার্ক নয়; ৯ হলো হসন্ত (Virama), ২৩০ ওপরে বসা মার্ক, ২২০ নিচে বসা।",
+        "en": "The order marks go in when several sit on one character: 0 is not a mark; 9 is a virama, 230 a mark above, 220 one below."
+      }
+    },
+    "width": {
+      "bn": "ইস্ট এশিয়ান উইডথ", "en": "East Asian width",
+      "about": {
+        "bn": "চাইনিজ, জাপানিজ ও কোরিয়ান লেখায় ক্যারেক্টারটি কতটা চওড়া জায়গা নেয়: Wide (পুরো ঘর), Narrow, Ambiguous বা Neutral।",
+        "en": "How wide the character sits in Chinese, Japanese and Korean text: Wide (a full cell), Narrow, Ambiguous or Neutral."
+      }
+    },
+    "line_break": {
+      "bn": "লাইন ব্রেক", "en": "Line break",
+      "about": {
+        "bn": "এর আগে বা পরে লাইন ভাঙা যায় কি না, যেমন Alphabetic, Ideographic, Break After, Glue।",
+        "en": "Whether a line may break before or after it, such as Alphabetic, Ideographic, Break After or Glue."
+      }
+    },
+    "indic": {
+      "bn": "ইন্ডিক ক্যাটাগরি", "en": "Indic categories",
+      "about": {
+        "bn": "ভারতীয় স্ক্রিপ্টে ক্যারেক্টারের কাজ (Syllabic Category: Consonant, Vowel Dependent, Virama…) আর স্বরচিহ্ন কোথায় বসে (Positional Category: Left, Right, Top, Bottom)।",
+        "en": "The character's part in an Indic script (Syllabic Category: Consonant, Vowel Dependent, Virama…) and where a vowel sign sits (Positional Category: Left, Right, Top, Bottom)."
+      }
+    },
+    "arabic_joining": {
+      "bn": "অ্যারাবিক জয়েনিং", "en": "Arabic joining",
+      "about": {
+        "bn": "অ্যারাবিক ধরনের স্ক্রিপ্টে অক্ষরটি দুই পাশে জোড়ে (Dual Joining), শুধু ডানে (Right Joining), না কোনো দিকেই নয়; আর কোন আকারের দলে পড়ে (Joining Group)।",
+        "en": "In Arabic-type scripts, whether the letter joins on both sides (Dual Joining), only to the right (Right Joining) or not at all, and which shape family it belongs to (Joining Group)."
+      }
+    },
+    "mirrored": {
+      "bn": "মিররড", "en": "Mirrored",
+      "about": {
+        "bn": "ডান-থেকে-বাঁ লেখায় আয়নার মতো উল্টে আঁকা হয় কি না, যেমন বন্ধনী ( ), আর কোন ক্যারেক্টার তার উল্টো রূপ।",
+        "en": "Whether it's drawn flipped in right-to-left text, as brackets ( ) are, and which character is its mirror image."
+      }
+    },
+    "yes": { "bn": "হ্যাঁ", "en": "Yes" },
+    "decomposition": {
+      "bn": "ডিকম্পোজিশন", "en": "Decomposition",
+      "about": {
+        "bn": "যে ক্যারেক্টারগুলো মিলে এটি তৈরি, যেমন ড় = ড + ়। <compat> ধরনের বিভাজন শুধু কাছাকাছি সমতুল্য, হুবহু নয়।",
+        "en": "The characters it's made of, as ড় is ড + ়. A tagged decomposition such as <compat> is only a near equivalent, not an exact one."
+      }
+    },
+    "numeric": {
+      "bn": "নিউমেরিক ভ্যালু", "en": "Numeric value",
+      "about": { "bn": "অঙ্ক বা সংখ্যাবাচক চিহ্ন হলে তার মান, যেমন ৫ = 5।", "en": "For a digit or number sign, its value, as ৫ is 5." }
+    },
+    "case": {
+      "bn": "কেস", "en": "Case",
+      "about": {
+        "bn": "রোমান, গ্রিক বা সিরিলিকের মতো স্ক্রিপ্টে ক্যারেক্টারটির আপারকেস, লোয়ারকেস ও টাইটেলকেস রূপ। বাংলায় কেস নেই।",
+        "en": "In scripts such as Latin, Greek or Cyrillic, the character's uppercase, lowercase and titlecase forms. Bengali has no case."
+      }
+    },
+    "upper": { "bn": "আপার", "en": "upper" },
+    "lower": { "bn": "লোয়ার", "en": "lower" },
+    "titlecase": { "bn": "টাইটেল", "en": "title" },
+    "aliases": {
+      "bn": "ফর্মাল অ্যালিয়াস", "en": "Formal aliases",
+      "about": {
+        "bn": "নেমের পাশে ইউনিকোডের দেওয়া আরেকটি নাম: ভুল নেমের সংশোধন (correction), কন্ট্রোল ক্যারেক্টারের নাম (control), বা সংক্ষেপ (abbreviation)।",
+        "en": "Another name Unicode gives besides the name: a correction of a wrong name, a control character's name, or an abbreviation."
+      }
+    },
+    "identifiers": {
+      "bn": "আইডেন্টিফায়ার", "en": "In identifiers",
+      "about": {
+        "bn": "ওয়েব অ্যাড্রেস, ইউজারনেম বা প্রোগ্রামের নামে ক্যারেক্টারটি ব্যবহার করা নিরাপদ (Allowed) কি না, ইউনিকোডের সিকিউরিটি ডেটা অনুযায়ী।",
+        "en": "Whether the character is safe in web addresses, usernames and program names (Allowed), by Unicode's security data."
+      }
+    },
+    "allowed": { "bn": "অ্যালাউড", "en": "Allowed" },
+    "restricted": { "bn": "রেস্ট্রিক্টেড", "en": "Restricted" }
+  },
+
+  "cards": {
+    "notes": {
+      "bn": "নোট ও ক্রস-রেফারেন্স", "en": "Notes and cross references",
+      "about": {
+        "bn": "ইউনিকোডের নেমস লিস্ট থেকে: অন্য প্রচলিত নাম (=), ব্যবহারের টীকা (•), আর কাছাকাছি বা গুলিয়ে যাওয়ার মতো ক্যারেক্টার (→)।",
+        "en": "From Unicode's names list: other common names (=), notes on use (•), and related characters or ones easily confused with it (→)."
+      }
+    },
+    "confusables": {
+      "bn": "কনফিউজেবল", "en": "Looks like",
+      "about": {
+        "bn": "যে ক্যারেক্টার বা ক্যারেক্টারগুলো দেখতে প্রায় হুবহু এক, যেমন লাতিন o আর গ্রিক ο; প্রতারণামূলক ঠিকানা ধরতে ব্যবহৃত হয়।",
+        "en": "The character or characters that look nearly the same, as Latin o and Greek ο do; used to catch deceptive addresses."
+      }
+    },
+    "unikemet": {
+      "bn": "ইউনিকেমেট (ইজিপশিয়ান হায়ারোগ্লিফ)", "en": "Unikemet (Egyptian hieroglyph)",
+      "about": {
+        "bn": "ইজিপশিয়ান হায়ারোগ্লিফের ডেটাবেস (UAX #57), ইউনিহানের মতো, হায়ারোগ্লিফ ব্লকের প্রতিটি সাইনের জন্য।",
+        "en": "The database of Egyptian hieroglyphs (UAX #57), like Unihan but for the hieroglyph blocks' signs."
+      }
+    },
+    "emoji": {
+      "bn": "ইমোজি", "en": "Emoji",
+      "about": { "bn": "ইমোজি হলে তার গ্রুপ ও সাবগ্রুপ, আর কোন ইমোজি ভার্শনে যুক্ত।", "en": "For an emoji, its group and subgroup, and the emoji version that added it." }
+    },
+    "unihan": {
+      "bn": "ইউনিহান (CJK আইডিওগ্রাফ)", "en": "Unihan (CJK ideograph)",
+      "about": {
+        "bn": "চাইনিজ, জাপানিজ, কোরিয়ান ও ভিয়েতনামিজে ব্যবহৃত হান ক্যারেক্টারের ডেটাবেস (UAX #38): উচ্চারণ, অর্থ, গঠন ও রূপভেদ।",
+        "en": "The database of the Han characters used in Chinese, Japanese, Korean and Vietnamese (UAX #38): readings, meanings, structure and variants."
+      }
+    },
+    "encodings": {
+      "bn": "এনকোডিং", "en": "Encodings",
+      "about": {
+        "bn": "ক্যারেক্টারটি বাইটে (UTF-8, UTF-16, UTF-32) আর HTML, CSS, JavaScript, Python ও URL-এ কীভাবে লেখা হয়; চাপলে কপি হয়।",
+        "en": "How the character is written in bytes (UTF-8, UTF-16, UTF-32) and in HTML, CSS, JavaScript, Python and URLs; choose one to copy it."
+      }
+    },
+    "cuneiform": {
+      "bn": "কীলকলিপির পাঠ", "en": "Cuneiform readings",
+      "about": {
+        "bn": "চিহ্নটার নাম, আর সেটা কীভাবে পড়া হয়: আক্কাদীয় আর সুমেরীয় লেখায় কোন পাঠ কতবার পাওয়া যায় (Oracc আর ETCSL-এর হিসাবে), আর সাইন লিস্টে তার বাকি পাঠগুলো।",
+        "en": "The sign's name, and its readings: how often Oracc's Akkadian texts and ETCSL's Sumerian ones read it so, and its other readings in the ORACC sign list."
+      }
+    }
+  },
+
+  "unikemet": {
+    "gardiner": {
+      "bn": "গার্ডিনার", "en": "Gardiner",
+      "about": {
+        "bn": "অ্যালান গার্ডিনারের সাইন লিস্টে সাইনটির নম্বর, যেমন A1 (বসা পুরুষ); বর্ণ দলটির বিষয় বোঝায় (A মানুষ, D শরীরের অংশ, G পাখি…)।",
+        "en": "The sign's number in Alan Gardiner's sign list, such as A1 (seated man); the letter is the group's subject (A people, D parts of the body, G birds…)."
+      }
+    },
+    "description": { "bn": "ডেসক্রিপশন", "en": "Description", "about": { "bn": "সাইনটিতে কী আঁকা আছে।", "en": "What the sign depicts." } },
+    "function": {
+      "bn": "ফাংশন", "en": "Function",
+      "about": {
+        "bn": "লেখায় সাইনটির কাজ: শব্দের ছবি (লোগোগ্রাম), ধ্বনি (ফোনোগ্রাম), বা অর্থ বোঝানোর চিহ্ন (ডিটারমিনেটিভ)।",
+        "en": "What the sign does in writing: stand for a word (logogram), a sound (phonogram), or mark a meaning (determinative)."
+      }
+    }
+  },
+
+  "unihan": {
+    "rs": {
+      "bn": "র‍্যাডিক্যাল-স্ট্রোক", "en": "Radical + strokes",
+      "about": {
+        "bn": "kRSUnicode: কাংসি র‍্যাডিক্যালের নম্বর আর র‍্যাডিক্যাল বাদে বাকি স্ট্রোক, যেমন 72.4 = র‍্যাডিক্যাল ৭২ (日) + ৪ স্ট্রোক। ' চিহ্ন মানে র‍্যাডিক্যালটি সিমপ্লিফায়েড রূপে।",
+        "en": "kRSUnicode: the Kangxi radical's number and the strokes beyond it, as 72.4 is radical 72 (日) plus 4 strokes. A ' means the radical is in its simplified form."
+      }
+    },
+    "d": { "bn": "ডেফিনিশন", "en": "Definition", "about": { "bn": "kDefinition: ইংরেজিতে ক্যারেক্টারটির অর্থ।", "en": "kDefinition: the character's meaning in English." } },
+    "m": { "bn": "ম্যান্ডারিন", "en": "Mandarin", "about": { "bn": "kMandarin: পিনইনে ম্যান্ডারিন উচ্চারণ।", "en": "kMandarin: the Mandarin reading, in pinyin." } },
+    "c": { "bn": "ক্যান্টোনিজ", "en": "Cantonese", "about": { "bn": "kCantonese: জ্যুৎপিং-এ ক্যান্টোনিজ উচ্চারণ।", "en": "kCantonese: the Cantonese reading, in Jyutping." } },
+    "ja_on": { "bn": "জাপানিজ অন", "en": "Japanese on", "about": { "bn": "kJapaneseOn: চীনা থেকে আসা জাপানি উচ্চারণ (অন'ইয়োমি), রোমান হরফে।", "en": "kJapaneseOn: the Japanese reading borrowed from Chinese (on'yomi), in Latin letters." } },
+    "ja_kun": { "bn": "জাপানিজ কুন", "en": "Japanese kun", "about": { "bn": "kJapaneseKun: জাপানি নিজস্ব শব্দের উচ্চারণ (কুন'ইয়োমি), রোমান হরফে।", "en": "kJapaneseKun: the native Japanese reading (kun'yomi), in Latin letters." } },
+    "ja_kana": { "bn": "কানা", "en": "In kana", "about": { "bn": "kJapanese: জাপানি উচ্চারণ কানায়।", "en": "kJapanese: the Japanese readings in kana." } },
+    "ko_hangul": { "bn": "কোরিয়ান", "en": "Korean", "about": { "bn": "kHangul: কোরিয়ান উচ্চারণ হাঙ্গুলে।", "en": "kHangul: the Korean reading, in Hangul." } },
+    "vi": { "bn": "ভিয়েতনামিজ", "en": "Vietnamese", "about": { "bn": "kVietnamese: ভিয়েতনামি উচ্চারণ।", "en": "kVietnamese: the Vietnamese reading." } },
+    "tang": { "bn": "তাং", "en": "Tang", "about": { "bn": "kTang: তাং যুগের (৭ম–১০ম শতক) চীনা উচ্চারণের পুনর্গঠন।", "en": "kTang: a reconstruction of how it was said in Tang-dynasty Chinese (7th–10th c.)." } },
+    "s": { "bn": "টোটাল স্ট্রোক", "en": "Total strokes", "about": { "bn": "kTotalStrokes: ক্যারেক্টারটি লিখতে মোট কতগুলো স্ট্রোক লাগে।", "en": "kTotalStrokes: how many strokes it takes to write." } },
+    "cj": { "bn": "ছাংজিয়ে", "en": "Cangjie", "about": { "bn": "kCangjie: ছাংজিয়ে কি-বোর্ডে ক্যারেক্টারটি টাইপ করার কোড।", "en": "kCangjie: the code for typing it with the Cangjie input method." } },
+    "fc": { "bn": "ফোর-কর্নার", "en": "Four-corner", "about": { "bn": "kFourCornerCode: চার কোণের আকার দেখে ডিকশনারিতে খোঁজার কোড।", "en": "kFourCornerCode: the code for looking it up in a dictionary by the shapes at its four corners." } },
+    "gr": { "bn": "গ্রেড লেভেল", "en": "Grade level", "about": { "bn": "kGradeLevel: হংকং বা জাপানের স্কুলে কোন শ্রেণিতে শেখানো হয়।", "en": "kGradeLevel: the school grade that teaches it, in Hong Kong or Japan." } },
+    "sim": { "bn": "সিমপ্লিফায়েড", "en": "Simplified", "about": { "bn": "kSimplifiedVariant: এর সিমপ্লিফায়েড চাইনিজ রূপ।", "en": "kSimplifiedVariant: its simplified Chinese form." } },
+    "trad": { "bn": "ট্র্যাডিশনাল", "en": "Traditional", "about": { "bn": "kTraditionalVariant: এর ট্র্যাডিশনাল চাইনিজ রূপ।", "en": "kTraditionalVariant: its traditional Chinese form." } },
+    "sem": { "bn": "সিমান্টিক ভ্যারিয়েন্ট", "en": "Semantic variants", "about": { "bn": "kSemanticVariant: একই অর্থের অন্য ক্যারেক্টার, যা এর জায়গায় লেখা যায়।", "en": "kSemanticVariant: other characters with the same meaning that can stand in for it." } },
+    "zvar": { "bn": "জেড-ভ্যারিয়েন্ট", "en": "Z-variants", "about": { "bn": "kZVariant: একই ক্যারেক্টারের একটু আলাদা আঁকা রূপ, যা আলাদা কোড পয়েন্ট পেয়েছে।", "en": "kZVariant: the same character drawn slightly differently, given a code point of its own." } }
+  },
+
+  "learner": {
+    "title": {
+      "bn": "লার্নিং", "en": "For learners",
+      "about": {
+        "bn": "হান ক্যারেক্টারের জন্য: কোন লিস্ট বা লেভেলে শেখানো হয়, র‍্যাডিক্যাল, ম্যান্ডারিন ও জাপানিজ রিডিং আর মিনিং। ব্যাজে চাপলে সেই লেভেল খোলে।",
+        "en": "For Han characters: which lists and levels teach it, its radical, and its Mandarin and Japanese readings and meanings. Choose a badge to open that level."
+      }
+    },
+    "radical": {
+      "bn": "র‍্যাডিক্যাল", "en": "Radical",
+      "about": {
+        "bn": "যে অংশ ধরে কাংসি ডিকশনারি ক্যারেক্টারটিকে সাজায়, যেমন 明-এর র‍্যাডিক্যাল 日। ২১৪টি র‍্যাডিক্যাল আছে।",
+        "en": "The part the Kangxi dictionary files the character under, as 明 is filed under 日. There are 214 radicals."
+      }
+    },
+    "residual": { "bn": "+ {n} স্ট্রোক", "en": "+ {n} strokes" },
+    "mandarin": { "bn": "ম্যান্ডারিন", "en": "Mandarin" },
+    "meaning": { "bn": "মিনিং", "en": "Meaning" },
+    "japanese_readings": {
+      "bn": "জাপানিজ রিডিং", "en": "Japanese readings",
+      "about": { "bn": "অন (চীনা থেকে আসা) আর কুন (জাপানি নিজস্ব) উচ্চারণ, কানায়।", "en": "On (borrowed from Chinese) and kun (native Japanese) readings, in kana." }
+    },
+    "japanese_meaning": { "bn": "জাপানিজ মিনিং", "en": "Meaning in Japanese" },
+    "structure": {
+      "bn": "স্ট্রাকচার (IDS)", "en": "How it's built",
+      "about": {
+        "bn": "আইডিওগ্রাফিক ডেসক্রিপশন সিকোয়েন্স: ক্যারেক্টারটি কোন কোন অংশে কীভাবে সাজানো, যেমন 明 = ⿰日月 (বাঁয়ে 日, ডানে 月)। প্রতিটি অংশে চাপলে সেটি খোলে; {22}-এর মতো নম্বর মানে ইউনিকোডে নেই এমন অংশ।",
+        "en": "The Ideographic Description Sequence: which parts the character is made of and how they're arranged, as 明 is ⿰日月 (日 on the left, 月 on the right). Choose a part to open it; a number such as {22} is a part Unicode doesn't encode."
+      }
+    },
+    "unencoded": { "bn": "ইউনিকোডে নেই এমন অংশ", "en": "A component Unicode doesn't encode" },
+    "words": {
+      "bn": "ভোকাবুলারি", "en": "Words",
+      "about": { "bn": "যে শব্দগুলোতে ক্যারেক্টারটি আছে, তাদের রিডিং, মিনিং আর লেভেলসহ।", "en": "Words the character is in, with their readings, meanings and levels." }
+    },
+    "stroke_order": {
+      "bn": "স্ট্রোক অর্ডার", "en": "Stroke order",
+      "about": {
+        "bn": "কোন ক্রমে আর কোন দিকে স্ট্রোকগুলো টানা হয়, অ্যানিমেশনে। নম্বর দেখাতে # চাপুন।",
+        "en": "The order and direction its strokes are drawn in, animated. Choose # to number them."
+      }
+    },
+    "hear_mandarin": { "bn": "ম্যান্ডারিনে শুনুন", "en": "Hear it in Mandarin" },
+    "hear_japanese": { "bn": "জাপানিজে শুনুন", "en": "Hear it in Japanese" },
+    "strokes_total": { "bn": "{n}টি স্ট্রোক", "en": "{n} strokes" },
+    "strokes_progress": { "bn": "{total}টির {n}টি", "en": "{n} of {total}" },
+    "previous_stroke": { "bn": "আগের স্ট্রোক", "en": "Previous stroke" },
+    "next_stroke": { "bn": "পরের স্ট্রোক", "en": "Next stroke" },
+    "play": { "bn": "প্লে", "en": "Play" },
+    "pause": { "bn": "পজ", "en": "Pause" },
+    "stroke_numbers": { "bn": "স্ট্রোক নম্বর দেখান", "en": "Show stroke numbers" },
+    "in_no_list": { "bn": "কোনো লিস্টে নেই", "en": "In no list" }
+  },
+
+  "ids": {
+    "⿰": { "bn": "লেফট টু রাইট", "en": "Left to right" },
+    "⿱": { "bn": "অ্যাবাভ টু বিলো", "en": "Above to below" },
+    "⿲": { "bn": "লেফট, মিডল, রাইট", "en": "Left, middle and right" },
+    "⿳": { "bn": "অ্যাবাভ, মিডল, বিলো", "en": "Above, middle and below" },
+    "⿴": { "bn": "ফুল সারাউন্ড", "en": "Full surround" },
+    "⿵": { "bn": "সারাউন্ড ফ্রম অ্যাবাভ", "en": "Surround from above" },
+    "⿶": { "bn": "সারাউন্ড ফ্রম বিলো", "en": "Surround from below" },
+    "⿷": { "bn": "সারাউন্ড ফ্রম লেফট", "en": "Surround from left" },
+    "⿸": { "bn": "সারাউন্ড ফ্রম আপার লেফট", "en": "Surround from upper left" },
+    "⿹": { "bn": "সারাউন্ড ফ্রম আপার রাইট", "en": "Surround from upper right" },
+    "⿺": { "bn": "সারাউন্ড ফ্রম লোয়ার লেফট", "en": "Surround from lower left" },
+    "⿻": { "bn": "ওভারলেইড", "en": "Overlaid" },
+    "⿼": { "bn": "সারাউন্ড ফ্রম রাইট", "en": "Surround from right" },
+    "⿽": { "bn": "সারাউন্ড ফ্রম লোয়ার রাইট", "en": "Surround from lower right" },
+    "⿾": { "bn": "হরাইজন্টাল রিফ্লেকশন", "en": "Horizontal reflection" },
+    "⿿": { "bn": "রোটেশন", "en": "Rotation" },
+    "㇯": { "bn": "সাবট্রাকশন", "en": "Subtraction" },
+    "〾": { "bn": "ভ্যারিয়েন্ট অফ", "en": "A variant of" }
+  },
+
+  "lists": {
+    "label": { "bn": "লিস্ট", "en": "List" },
+    "kangxi": {
+      "bn": "কাংসি র‍্যাডিক্যাল ও স্ট্রোক", "en": "Kangxi radicals and strokes",
+      "about": {
+        "bn": "১৭১৬ সালের কাংসি ডিকশনারির পদ্ধতি: প্রতিটি ক্যারেক্টার একটি র‍্যাডিক্যালের নিচে, তারপর র‍্যাডিক্যাল বাদে বাকি স্ট্রোক ধরে সাজানো। কাগজের ডিকশনারিতে এভাবেই খোঁজা হয়।",
+        "en": "The method of the 1716 Kangxi dictionary: each character filed under one radical, then by the strokes left once the radical is counted. Paper dictionaries are searched this way."
+      }
+    },
+    "hsk": {
+      "bn": "HSK 3.0 (চাইনিজ)", "en": "HSK 3.0 (Chinese)",
+      "about": { "bn": "চীনের সরকারি চাইনিজ ভাষার পরীক্ষা, ২০২১-এর নতুন রূপে: ব্যান্ড ১ থেকে ৭-৯।", "en": "China's official test of Chinese, in its 2021 form: bands 1 to 7-9." }
+    },
+    "tocfl": {
+      "bn": "TOCFL (তাইওয়ানিজ ম্যান্ডারিন)", "en": "TOCFL (Taiwanese Mandarin)",
+      "about": { "bn": "তাইওয়ানের চাইনিজ ভাষার পরীক্ষা, ট্র্যাডিশনাল ক্যারেক্টারে: Novice থেকে C1।", "en": "Taiwan's test of Chinese, in traditional characters: Novice to C1." }
+    },
+    "joyo": {
+      "bn": "জোয়ো কাঞ্জি (জাপানিজ স্কুল গ্রেড)", "en": "Jōyō kanji (Japanese school grades)",
+      "about": {
+        "bn": "জাপান সরকারের প্রতিদিনের ব্যবহারের ২,১৩৬টি কাঞ্জির তালিকা, প্রাইমারি স্কুলের গ্রেড ১-৬ আর সেকেন্ডারি ধরে। জিনমেইয়ো হলো নামে ব্যবহৃত বাড়তি কাঞ্জি।",
+        "en": "The Japanese government's list of 2,136 kanji for everyday use, by primary school grades 1–6 and secondary school. Jinmeiyō are the extra kanji allowed in names."
+      }
+    },
+    "jlpt": {
+      "bn": "JLPT (জাপানিজ)", "en": "JLPT (Japanese)",
+      "about": { "bn": "জাপানি ভাষার দক্ষতার পরীক্ষা, N5 (সহজ) থেকে N1। সরকারি তালিকা নেই; লেভেলগুলো প্রচলিত অনানুষ্ঠানিক তালিকা থেকে।", "en": "The Japanese-Language Proficiency Test, from N5 (easiest) to N1. It has no official list; the levels come from the usual unofficial ones." }
+    },
+    "zipf": {
+      "bn": "জিপ্ফ ফ্রিকোয়েন্সি (SUBTLEX)", "en": "How common in spoken Chinese (SUBTLEX)",
+      "about": {
+        "bn": "সিনেমার সংলাপে ক্যারেক্টারটি কতবার আসে, জিপ্ফ স্কেলে (১ বিরল থেকে ৭ সর্বত্র): কোর ≥ ৫.৫, কমন ≥ ৪.৫, জেনারেল ≥ ৩.৫, বাকিগুলো লো।",
+        "en": "How often the character comes up in film dialogue, on the Zipf scale (1 rare to 7 everywhere): Core from 5.5, Common from 4.5, General from 3.5, the rest Low."
+      }
+    },
+    "band": { "bn": "ব্যান্ড {tier}", "en": "Band {tier}" },
+    "grade": { "bn": "গ্রেড {n}", "en": "Grade {n}" },
+    "secondary": { "bn": "সেকেন্ডারি", "en": "Secondary" },
+    "joyo_grade": { "bn": "জোয়ো, গ্রেড {n}", "en": "Jōyō, grade {n}" },
+    "joyo_secondary": { "bn": "জোয়ো, সেকেন্ডারি", "en": "Jōyō, secondary school" },
+    "jinmeiyo": { "bn": "জিনমেইয়ো (নেম কাঞ্জি)", "en": "Jinmeiyō (name kanji)" },
+    "jinmeiyo_variant": { "bn": "জিনমেইয়ো (জোয়োর ভ্যারিয়েন্ট)", "en": "Jinmeiyō (variant of a Jōyō kanji)" },
+    "zipf_core": { "bn": "কোর", "en": "Core" },
+    "zipf_common": { "bn": "কমন", "en": "Common" },
+    "zipf_general": { "bn": "জেনারেল", "en": "General" },
+    "zipf_low": { "bn": "লো", "en": "Low" }
+  },
+
+  "study": {
+    "radical": { "bn": "র‍্যাডিক্যাল", "en": "Radical" },
+    "previous_radical": { "bn": "আগের র‍্যাডিক্যাল", "en": "Previous radical" },
+    "next_radical": { "bn": "পরের র‍্যাডিক্যাল", "en": "Next radical" },
+    "level": { "bn": "লেভেল", "en": "Level" },
+    "previous_level": { "bn": "আগের লেভেল", "en": "Previous level" },
+    "next_level": { "bn": "পরের লেভেল", "en": "Next level" },
+    "find": { "bn": "সার্চ", "en": "Find" },
+    "find_placeholder": { "bn": "ক্যারেক্টার, শব্দ (যেমন 学习) বা U+4E00", "en": "A character, a word (such as 学习) or U+4E00" },
+    "find_label": { "bn": "ক্যারেক্টার বা শব্দ সার্চ", "en": "Find a character or word" },
+    "find_help": { "bn": "ক্যারেক্টার, শব্দ বা U+4E00-এর মতো কোড লিখুন।", "en": "Type a character, a word, or a code such as U+4E00." },
+    "not_in_radicals": { "bn": "{cp} র‍্যাডিক্যাল ইনডেক্সে নেই।", "en": "{cp} isn't in the radical index." },
+    "not_in_list": { "bn": "{char} {list}-এ নেই।", "en": "{char} isn't in {list}." },
+    "view": { "bn": "ভিউ", "en": "View" },
+    "view_grid": {
+      "bn": "গ্রিড", "en": "Grid",
+      "about": { "bn": "লেভেলের সব ক্যারেক্টার একসাথে। নিচের দাগ দেখায় কতটা শেখা হয়েছে, ★ দেখায় স্টার দেওয়া।", "en": "All of a level's characters at once. The line under one shows how well it's known, and ★ marks a starred one." }
+    },
+    "view_cards": {
+      "bn": "ফ্ল্যাশকার্ড", "en": "Cards",
+      "about": {
+        "bn": "একটি করে ক্যারেক্টার; উল্টালে রিডিং আর মিনিং। কতটা মনে ছিল তা দিয়ে গ্রেড দিন: অ্যাগেইন ও হার্ড রাখে লার্নিং-এ, গুড পাঠায় রিভিউতে, ইজি (বা কয়েকবার গুড) করে মাস্টারড। কি-বোর্ডে স্পেস উল্টায়, ১-৪ গ্রেড দেয়।",
+        "en": "One character at a time; turn it over for its readings and meanings. Grade how well you knew it: Again and Hard keep it in Learning, Good puts it up for Review, and Easy, or Good a few times, marks it Known. On a keyboard, space turns the card and 1–4 grade it."
+      }
+    },
+    "view_words": {
+      "bn": "ভোকাবুলারি", "en": "Words",
+      "about": { "bn": "লেভেলের শব্দ, শব্দ, রিডিং বা মিনিং দিয়ে ফিল্টার করা যায়।", "en": "The level's words, which you can filter by word, reading or meaning." }
+    },
+    "all_radicals": { "bn": "সব ২১৪টি র‍্যাডিক্যাল, স্ট্রোক ধরে", "en": "All 214 radicals, by strokes" },
+    "word_parts": { "bn": "শব্দের ক্যারেক্টারগুলো", "en": "The word's characters" },
+    "radical_heading": { "bn": "র‍্যাডিক্যাল {n} · {name}", "en": "Radical {n} · {name}" },
+    "radical_summary": {
+      "bn": "{strokes} স্ট্রোকের র‍্যাডিক্যাল · {total}টি ক্যারেক্টার · {groups}টি গ্রুপ",
+      "en": "{strokes}-stroke radical · {total} characters · {groups} groups"
+    },
+    "remaining": {
+      "bn": "রেসিডুয়াল স্ট্রোক…", "en": "Remaining strokes…",
+      "about": {
+        "bn": "র‍্যাডিক্যাল বাদে ক্যারেক্টারের বাকি স্ট্রোক; কাংসি গ্রিডের গ্রুপগুলো এ ধরে সাজানো।",
+        "en": "The strokes in a character beyond its radical; the Kangxi grid's groups are sorted by this."
+      }
+    },
+    "group_heading": { "bn": "{radical} + {n} স্ট্রোক", "en": "{radical} + {n} strokes" },
+    "progress": { "bn": "{total}টির {learned}টি শুরু ({percent}%)", "en": "{learned} of {total} started ({percent}%)" },
+    "progress_detail": { "bn": "{mastered}টি মাস্টারড · {starred}টি স্টারড", "en": "{mastered} known · {starred} starred" },
+    "filter": { "bn": "ফিল্টার", "en": "Filter" },
+    "all_characters": { "bn": "সব ক্যারেক্টার", "en": "All characters" },
+    "anki": {
+      "bn": "অ্যাঙ্কি ফাইল", "en": "Anki file",
+      "about": { "bn": "লেভেলের ক্যারেক্টার ও শব্দ একটি ফাইলে, অ্যাঙ্কি (ফ্ল্যাশকার্ড অ্যাপ) সরাসরি ইমপোর্ট করতে পারে।", "en": "The level's characters and words in one file that Anki, the flash-card app, imports as it is." }
+    },
+    "anki_title": { "bn": "অ্যাঙ্কিতে ইমপোর্টের জন্য", "en": "For importing into Anki" },
+    "reset": { "bn": "রিসেট", "en": "Start over" },
+    "reset_confirm": { "bn": "এই লেভেলের {n}টি ক্যারেক্টারের প্রোগ্রেস মুছে যাবে। স্টার থাকবে।", "en": "This clears progress on {n} characters in this level. Stars stay." },
+    "no_cards": { "bn": "এই ফিল্টারে কোনো কার্ড নেই।", "en": "No cards match this filter." },
+    "no_characters": { "bn": "এই ফিল্টারে কোনো ক্যারেক্টার নেই।", "en": "No characters match this filter." },
+    "kangxi_hint": {
+      "bn": "কাংসি ডিকশনারি প্রতিটি ক্যারেক্টারকে একটি র‍্যাডিক্যালের নিচে রাখে, তারপর র‍্যাডিক্যাল বাদে বাকি স্ট্রোক ধরে সাজায়। কাগজের ডিকশনারিতে এভাবেই খোঁজা হয়।",
+      "en": "The Kangxi dictionary files each character under one radical, then by the strokes left once the radical is counted. Paper dictionaries are searched this way."
+    },
+    "list_hint": {
+      "bn": "নিচের দাগ দেখায় কতটা শেখা হয়েছে, আর ★ দেখায় স্টার দেওয়া ক্যারেক্টার। প্রোগ্রেস শুধু এই ব্রাউজারে থাকে।",
+      "en": "The line under a character shows how well it's known, and a star marks one you've starred. Progress is kept in this browser only."
+    },
+    "card_counter": { "bn": "{total}টির {n} নম্বর", "en": "Card {n} of {total}" },
+    "shuffle": { "bn": "শাফল", "en": "Shuffle" },
+    "star": { "bn": "স্টার", "en": "Star" },
+    "turn_card": { "bn": "কার্ড উল্টান", "en": "Turn the card over" },
+    "tap_for_answer": { "bn": "আনসার দেখতে ট্যাপ করুন, বা স্পেস", "en": "Tap, or press space, for the answer" },
+    "show_answer": { "bn": "আনসার দেখুন", "en": "Show the answer" },
+    "previous_card": { "bn": "আগের কার্ড", "en": "Previous card" },
+    "next_card": { "bn": "পরের কার্ড", "en": "Next card" },
+    "again": { "bn": "অ্যাগেইন", "en": "Again" },
+    "hard": { "bn": "হার্ড", "en": "Hard" },
+    "good": { "bn": "গুড", "en": "Good" },
+    "easy": { "bn": "ইজি", "en": "Easy" },
+    "unlearned": { "bn": "আনলার্নড", "en": "Not learned" },
+    "learning": { "bn": "লার্নিং", "en": "Learning" },
+    "review": { "bn": "রিভিউ", "en": "Reviewing" },
+    "mastered": { "bn": "মাস্টারড", "en": "Known" },
+    "starred": { "bn": "স্টারড", "en": "Starred" },
+    "words_filter": { "bn": "শব্দ, রিডিং বা মিনিং দিয়ে ফিল্টার", "en": "Filter by word, reading or meaning" },
+    "words_filter_label": { "bn": "শব্দ ফিল্টার", "en": "Filter words" },
+    "words_count": { "bn": "{total}টির {n}টি শব্দ", "en": "{n} of {total} words" },
+    "no_words": { "bn": "কোনো শব্দ মেলেনি।", "en": "No words match." },
+    "words_failed": { "bn": "শব্দের লিস্ট লোড হলো না।", "en": "The word list couldn't be loaded." },
+    "show_more": { "bn": "আরও দেখুন (বাকি {n})", "en": "Show more ({n} left)" }
+  },
+
+  "fonts": {
+    "label": {
+      "bn": "ফন্ট", "en": "Font",
+      "about": {
+        "bn": "ক্যারেক্টারগুলো কোন ফন্টে দেখাবে। সাইটের ফন্ট ডিফল্ট; Noto CJK দেখায় চাইনিজ ও জাপানিজ ক্যারেক্টারের আঞ্চলিক রূপ; Unifont প্রায় সব ক্যারেক্টার দেখায়, তাই কোনো ঘর ফাঁকা থাকে না; Last Resort প্রতিটি ক্যারেক্টারকে তার ব্লকের চিহ্ন দিয়ে দেখায়। বেছে নিলে তবেই ফন্ট ডাউনলোড হয়, আর পছন্দটি এই ব্রাউজারে মনে থাকে।",
+        "en": "Which font the characters show in. The site's fonts are the default; Noto CJK shows the regional forms of Chinese and Japanese characters; Unifont has almost every character, so no cell stays blank; Last Resort shows each character as its block's sign. A font downloads only when picked, and this browser remembers the choice."
+      }
+    },
+    "site": { "bn": "সাইটের ফন্ট", "en": "The site's fonts" },
+    "noto-sc": { "bn": "Noto Serif SC (সিমপ্লিফায়েড চাইনিজ)", "en": "Noto Serif SC (simplified Chinese)" },
+    "noto-tc": { "bn": "Noto Serif TC (তাইওয়ান)", "en": "Noto Serif TC (Taiwan)" },
+    "noto-hk": { "bn": "Noto Serif HK (হংকং)", "en": "Noto Serif HK (Hong Kong)" },
+    "noto-jp": { "bn": "Noto Serif JP (জাপানিজ)", "en": "Noto Serif JP (Japanese)" },
+    "unifont": { "bn": "Unifont", "en": "Unifont" },
+    "unifont-t": { "bn": "Unifont, তাইওয়ানিজ", "en": "Unifont, Taiwanese forms" },
+    "unifont-jp": { "bn": "Unifont, জাপানিজ", "en": "Unifont, Japanese forms" },
+    "unifont-csur": { "bn": "Unifont, ConScript প্রাইভেট ইউজসহ", "en": "Unifont with ConScript private use" },
+    "last-resort": { "bn": "Last Resort (ব্লক সাইন)", "en": "Last Resort (block signs)" },
+    "system": { "bn": "ডিভাইসের ফন্ট", "en": "Your device's fonts" },
+    "group_noto": { "bn": "চাইনিজ ও জাপানিজ ক্যারেক্টারের জন্য", "en": "For Chinese and Japanese characters" },
+    "group_unifont": { "bn": "GNU Unifont: প্রায় সব ক্যারেক্টার", "en": "GNU Unifont: almost every character" },
+    "group_other": { "bn": "অন্যান্য", "en": "Other" }
+  },
+
+  "inspect": {
+    "too_long": { "bn": "প্রথম {n}টি কোড পয়েন্ট দেখানো হলো।", "en": "Showing the first {n} code points." },
+    "input": { "bn": "টেক্সট", "en": "Text" },
+    "placeholder": { "bn": "এখানে লিখুন বা পেস্ট করুন, যেমন অনু॑-", "en": "Type or paste here, such as অনু॑-" },
+    "empty": { "bn": "টেক্সট লিখলে তার ক্যারেক্টারগুলো এখানে দেখা যাবে।", "en": "The characters of your text will show here." },
+    "code_points": {
+      "bn": "কোড পয়েন্ট", "en": "Code points",
+      "about": { "bn": "টেক্সটে মোট কতগুলো ইউনিকোড ক্যারেক্টার।", "en": "How many Unicode characters the text has." }
+    },
+    "graphemes": {
+      "bn": "গ্রাফিম", "en": "Graphemes",
+      "about": {
+        "bn": "পাঠক যতগুলো অক্ষর দেখে: কার-চিহ্নসহ ব্যঞ্জন বা যুক্তাক্ষর একটি, যদিও তাতে কয়েকটি কোড পয়েন্ট থাকে।",
+        "en": "How many letters a reader sees: a consonant with its vowel sign, or a conjunct, is one, though it has several code points."
+      }
+    },
+    "utf8": { "bn": "UTF-8 বাইট", "en": "UTF-8 bytes" },
+    "utf16": { "bn": "UTF-16 ইউনিট", "en": "UTF-16 units" },
+    "invisible": {
+      "bn": "অদৃশ্য", "en": "Invisible",
+      "about": {
+        "bn": "যে ক্যারেক্টার নিজে কিছু আঁকে না, যেমন ZWJ, ZWNJ, ভ্যারিয়েশন সিলেক্টর বা বিশেষ স্পেস; লেখার চেহারা বা যুক্তাক্ষর বদলায়, কিন্তু চোখে পড়ে না।",
+        "en": "Characters that draw nothing themselves, such as ZWJ, ZWNJ, variation selectors or special spaces; they change how text looks or joins without being seen."
+      }
+    },
+    "nfc": { "bn": "NFC-তে আছে", "en": "In NFC" },
+    "not_nfc": {
+      "bn": "NFC-তে নেই", "en": "Not in NFC",
+      "about": {
+        "bn": "একই লেখা ইউনিকোডে কয়েকভাবে রাখা যায়; NFC হলো ওয়েবে প্রত্যাশিত যুক্ত রূপ। NFC-তে না থাকা লেখা দেখতে এক হলেও খুঁজলে মেলে না।",
+        "en": "The same text can be stored in Unicode in more than one way; NFC is the composed form the web expects. Text not in NFC looks the same but won't match in a search."
+      }
+    },
+    "scripts": { "bn": "স্ক্রিপ্ট", "en": "Scripts" }
+  },
+
+  "breakdown": {
+    "intro": {
+      "bn": "প্রতিটি রূপ কোন কোন ইউনিকোড ক্যারেক্টারে লেখা, একে একে। কোনো ক্যারেক্টারে চাপলে নিচ থেকে তার পুরো বিবরণ খোলে।",
+      "en": "The Unicode characters each form is written with, one by one. Choose one to see everything about it, in a panel that opens from the bottom."
+    },
+    "headword": { "bn": "হেডওয়ার্ড", "en": "Headword" },
+    "source": { "bn": "সোর্স ফর্ম", "en": "Source form" },
+    "variant": { "bn": "ভ্যারিয়েন্ট", "en": "Variant" },
+    "stage": { "bn": "স্টেজ", "en": "Stage" },
+    "sound_alike": { "bn": "সাউন্ড-অ্যালাইক", "en": "Sound-alike" },
+    "false_etymology": { "bn": "ফলস এটিমোলজি", "en": "False etymology" },
+    "cognate": { "bn": "কগনেট", "en": "Cognate" },
+    "confused": { "bn": "কনফিউজড উইথ", "en": "Confused with" },
+    "not_nfc": { "bn": "· NFC-তে নেই", "en": "· not in NFC" },
+    "in_map": { "bn": "ক্যারেক্টার ম্যাপে", "en": "In the Unicode map" }
+  },
+
+  "bijoy": {
+    "direction": { "bn": "দিক", "en": "Direction" },
+    "auto": { "bn": "নিজে থেকে", "en": "Detect" },
+    "to_unicode": { "bn": "বিজয় → ইউনিকোড", "en": "Bijoy → Unicode" },
+    "to_bijoy": { "bn": "ইউনিকোড → বিজয়", "en": "Unicode → Bijoy" },
+    "input": { "bn": "লেখা", "en": "Text" },
+    "placeholder": { "bn": "বিজয় বা ইউনিকোডে লেখা পেস্ট করুন", "en": "Paste text in Bijoy or Unicode" },
+    "found_bijoy": { "bn": "বিজয়ে লেখা মনে হচ্ছে", "en": "This looks like Bijoy" },
+    "found_unicode": { "bn": "ইউনিকোডে লেখা মনে হচ্ছে", "en": "This looks like Unicode" },
+    "output_unicode": { "bn": "ইউনিকোডে", "en": "In Unicode" },
+    "output_bijoy": { "bn": "বিজয়ে", "en": "In Bijoy" },
+    "font": { "bn": "ফন্ট", "en": "Font" },
+    "font_sutonny": { "bn": "সুতন্বী এমজে ও ওএমজে", "en": "SutonnyMJ and OMJ" },
+    "font_plain": { "bn": "সাধারণ", "en": "Plain" },
+    "font_sutonny_note": {
+      "bn": "বিজয়ের লেখা দেখানো হচ্ছে সুতন্বী এমজে ফন্টে, ইউনিকোডের লেখা সুতন্বী ওএমজে-তে। কপি করা বিজয়ের লেখাও কোনো এমজে ফন্টেই বসাতে হবে, নইলে তা ইংরেজি অক্ষরের হিজিবিজির মতো দেখাবে।",
+      "en": "Text in Bijoy shows in SutonnyMJ, text in Unicode in SutonnyOMJ. Bijoy text you copy needs an MJ font too, or it shows as a jumble of Latin letters."
+    },
+    "font_note": {
+      "bn": "বিজয়ের লেখা ঠিকঠাক দেখায় কেবল সুতন্বী এমজের মতো কোনো এমজে ফন্টে; সাধারণ ফন্টে তা ইংরেজি অক্ষরের হিজিবিজির মতো দেখায়। কপি করে সেই ফন্টে বসান।",
+      "en": "Text in Bijoy looks right only in an MJ font such as SutonnyMJ; in a plain font it shows as a jumble of Latin letters. Copy it into a document set in that font."
+    }
+  },
+
+  "cuneify": {
+    "direction": { "bn": "দিক", "en": "Direction" },
+    "to_cuneiform": { "bn": "প্রতিলিপি → কীলকলিপি", "en": "Transliteration → cuneiform" },
+    "to_transliteration": { "bn": "কীলকলিপি → প্রতিলিপি", "en": "Cuneiform → transliteration" },
+    "input_transliteration": { "bn": "প্রতিলিপি", "en": "Transliteration" },
+    "input_cuneiform": { "bn": "কীলকলিপি", "en": "Cuneiform" },
+    "placeholder_transliteration": {
+      "bn": "যেমন ša₂ nag-ba i-mu-ru (sza2 nag-ba i-mu-ru লিখলেও চলবে)",
+      "en": "Such as ša₂ nag-ba i-mu-ru, or in ASCII sza2 nag-ba i-mu-ru"
+    },
+    "placeholder_cuneiform": { "bn": "যেমন 𒃻 𒅘𒁀 𒄿𒈬𒊒 (শব্দগুলোর মাঝে ফাঁক রাখুন)", "en": "Such as 𒃻 𒅘𒁀 𒄿𒈬𒊒 (words apart by spaces)" },
+    "syntax": {
+      "bn": "লেখার নিয়ম: চিহ্নের নম্বর সাধারণ অঙ্কে বা ছোট করে, দুটোই চলে (ša2, ša₂)। দেবতার নাম বা জায়গার নামের আগে-পরে যে চিহ্ন শুধু ইঙ্গিত দেয়, সেটা বাঁকা বন্ধনীতে: {d}en-lil₂। পুরো শব্দ বোঝানো চিহ্ন, মানে লোগোগ্রাম, বড় হাতের অক্ষরে: E₂.GAL। জোড়া চিহ্ন এভাবে: |A.IGI| বা KA×BAD। সংখ্যা এভাবে: 3(diš), বা শুধু 3। ভাঙা জায়গায় আন্দাজে বসানো চিহ্ন [ ]-এর ভেতরে, পড়া যায় না এমন চিহ্ন x, আর হারিয়ে যাওয়া অংশ …।",
+      "en": "Indices in digits or as ₂ (ša2, ša₂), determinatives in braces ({d}en-lil₂), logograms in capitals with full stops (E₂.GAL), compounds as |A.IGI| or by name (KA×BAD), numbers with their unit (3(diš)) or as digits, a reading with an unknown index with its sign (šeₓ(|A.IGI|)); [ ] restored, x an unreadable sign, … a gap."
+    },
+    "language": {
+      "bn": "ভাষা", "en": "Language",
+      "about": {
+        "bn": "কোন ভাষার লেখা ধরে পাঠগুলো সাজানো হবে। আক্কাদীয়র জন্য Oracc-এর ৩২ লাখ পাঠের হিসাব, সুমেরীয়র জন্য ETCSL-এর লেখা থেকে গোনা পাঠ।",
+        "en": "Whose writing the readings are ranked by: in Akkadian, Oracc's count of 3.2 million readings; in Sumerian, readings counted in ETCSL's texts."
+      }
+    },
+    "akk": { "bn": "আক্কাদীয়", "en": "Akkadian" },
+    "sux": { "bn": "সুমেরীয়", "en": "Sumerian" },
+    "hand": {
+      "bn": "ফন্ট", "en": "Hand",
+      "about": {
+        "bn": "কীলকলিপি এক এক যুগে এক এক রকম করে লেখা হত। প্রতিটা ফন্ট এক একটা যুগের লেখার আদলে বানানো। কোনো ফন্টে কোনো চিহ্ন না থাকলে সেটা সাইটের ফন্টে দেখানো হয়, নিচে দাগ দিয়ে।",
+        "en": "Cuneiform was written differently in each age; each hand is a font after its scribes'. A sign a font lacks is drawn in the site's font, underlined."
+      }
+    },
+    "hand_site": { "bn": "সাইটের ফন্ট (Cuneiform OB)", "en": "The site's font (Cuneiform OB)" },
+    "hand_na": { "bn": "নব্য-আসিরীয় (Assurbanipal)", "en": "Neo-Assyrian (Assurbanipal)" },
+    "hand_nb": { "bn": "নব্য-ব্যাবিলনীয় (Esagil)", "en": "Neo-Babylonian (Esagil)" },
+    "hand_ob": { "bn": "প্রাচীন ব্যাবিলনীয়, টানা হাতের (Santakku)", "en": "Old Babylonian, cursive (Santakku)" },
+    "hand_obm": { "bn": "প্রাচীন ব্যাবিলনীয়, খোদাই করা (SantakkuM)", "en": "Old Babylonian, monumental (SantakkuM)" },
+    "hand_hit": { "bn": "হিত্তীয় (Ullikummi)", "en": "Hittite (Ullikummi)" },
+    "result": { "bn": "ফলাফল", "en": "Result" },
+    "sign_names": {
+      "bn": "চিহ্নের নাম", "en": "Sign names",
+      "about": {
+        "bn": "প্রতিটা চিহ্নের নাম (AN, KA×BAD), ইউনিকোডের নাম থেকে। পাঠ নিয়ে নিশ্চিত না হলে গবেষকেরা চিহ্ন এভাবেই লেখেন, তাই এই লাইনটা কখনো ভুল হয় না।",
+        "en": "Each sign by its name (AN, KA×BAD), from Unicode's: how Assyriologists write a sign whose reading is uncertain, so this line is never wrong."
+      }
+    },
+    "signs": { "bn": "প্রতিটা চিহ্ন আলাদা করে", "en": "Sign by sign" },
+    "reading": { "bn": "পাঠ", "en": "Reading" },
+    "sign": { "bn": "চিহ্ন", "en": "Sign" },
+    "name": { "bn": "নাম", "en": "Name" },
+    "others": { "bn": "অন্য বিকল্প", "en": "Other choices" },
+    "more": { "bn": "আরও {n}টি", "en": "{n} more" },
+    "times": { "bn": "{n} বার", "en": "{n} times" },
+    "list_only": { "bn": "শুধু সাইন লিস্টে আছে", "en": "Only in the sign list" },
+    "unknown": {
+      "bn": "চিহ্ন পাওয়া যায়নি", "en": "No sign found",
+      "about": {
+        "bn": "এই পাঠের কোনো চিহ্ন সাইন লিস্টে বা ইউনিকোডে নেই। বানান আর নম্বরটা আরেকবার দেখুন।",
+        "en": "Neither the sign list nor Unicode's names have a sign for this reading: check its spelling and index."
+      }
+    },
+    "unencoded": {
+      "bn": "ইউনিকোডে নেই", "en": "Not in Unicode",
+      "about": {
+        "bn": "সাইন লিস্টে চিহ্নটা আছে, কিন্তু ইউনিকোডে এখনো যোগ হয়নি।",
+        "en": "The sign list knows this reading's sign, but Unicode doesn't encode that sign yet."
+      }
+    },
+    "gap": { "bn": "ভাঙা, বা পড়া যায় না", "en": "Broken or unreadable" },
+    "restored": { "bn": "[ ]-এর ভেতরের চিহ্নগুলো আন্দাজে বসানো, তাই হালকা করে দেখানো।", "en": "Signs restored in brackets are faded." },
+    "not_in_hand": { "bn": "এই ফন্টে নেই, তাই সাইটের ফন্টে দেখানো", "en": "Not in this hand's font; drawn in the site's" },
+    "determinative": {
+      "bn": "শব্দের শুরু বা শেষে, তাই নির্দেশক", "en": "A determinative, by its place",
+      "about": {
+        "bn": "কিছু চিহ্ন উচ্চারণ করা হয় না, শুধু বলে দেয় শব্দটা কী ধরনের: {d} মানে দেবতার নাম, {ki} মানে জায়গার নাম। এমন চিহ্ন শব্দের শুরুতে বা শেষে থাকলে নির্দেশক ধরা হয়। তার সাধারণ পাঠগুলোও বিকল্পে থাকে।",
+        "en": "A sign that often stands before or after a word as a determinative ({d} before a god's name, {ki} after a place's) is taken as one at a word's start or end; its ordinary readings are among the choices."
+      }
+    },
+    "number": { "bn": "সংখ্যার চিহ্ন", "en": "A number sign" },
+    "from_forward": { "bn": "যে প্রতিলিপি থেকে বানানো, সেই পাঠ", "en": "Readings from the conversion before" },
+    "swap": { "bn": "উল্টো দিকে নিন", "en": "Turn it around" },
+    "open_inspector": { "bn": "ইন্সপেক্টরে খুলুন", "en": "Open in the inspector" },
+    "open_cuneify": { "bn": "কীলকলিপির পাতায় খুলুন", "en": "Open on the cuneiform page" },
+    "empty_transliteration": {
+      "bn": "প্রতিলিপি লিখুন বা পেস্ট করুন, প্রতিটা চিহ্ন আলাদা করে দেখা যাবে।",
+      "en": "Type or paste a transliteration to see its signs, one by one."
+    },
+    "empty_cuneiform": {
+      "bn": "কীলকলিপি লিখুন বা পেস্ট করুন, প্রতিটা চিহ্নের পাঠ আর নাম দেখা যাবে।",
+      "en": "Type or paste cuneiform to see each sign's readings and name."
+    },
+    "readings_akk": { "bn": "আক্কাদীয়তে (Oracc)", "en": "In Akkadian (Oracc)" },
+    "readings_sux": { "bn": "সুমেরীয়তে (ETCSL)", "en": "In Sumerian (ETCSL)" },
+    "readings_list": { "bn": "সাইন লিস্টে আরও", "en": "More in the sign list" },
+    "too_long": { "bn": "লেখাটি লম্বা: প্রথম {n}টি অক্ষর দেখানো হলো।", "en": "A long text: its first {n} characters are shown." },
+    "method": {
+      "bn": "পাঠ বাছাই", "en": "Readings by",
+      "about": {
+        "bn": "প্রতিটা চিহ্নের পাঠ তার পাশের চিহ্নগুলো দেখে বাছাই হয়। কোন পাঠের পাশে সাধারণত কোন পাঠ বসে, তা eBL আর ETCSL-এর লেখা থেকে শেখা। চাইলে প্রতিটা চিহ্ন আলাদা করেও পড়া যায়, তখন সবচেয়ে বেশি চলা পাঠটা আসে।",
+        "en": "Each sign's reading chosen by its neighbours' readings, as learned from which readings stand beside which in eBL's and ETCSL's editions; or each sign alone, at its commonest reading."
+      }
+    },
+    "by_context": { "bn": "পাশের চিহ্ন দেখে", "en": "Their neighbours" },
+    "by_count": { "bn": "প্রতিটা চিহ্ন আলাদা করে", "en": "Each sign alone" },
+    "context": { "bn": "পাশের চিহ্ন দেখে বাছাই", "en": "By its neighbours" },
+    "percent_note": { "bn": "শতাংশ মানে, শব্দের বাকি চিহ্নগুলো ধরে এই পাঠের সম্ভাবনা কত। কোনো বিকল্পের ওপর মাউস রাখলে দেখা যাবে লেখায় সেটা কতবার পাওয়া যায়।", "en": "Percentages: how likely the reading is, given the word's other signs; held over, how often texts in that language read the sign so." },
+    "together": { "bn": "{n}টি চিহ্ন একসঙ্গে", "en": "{n} signs together" },
+    "part_of_above": { "bn": "ওপরের পাঠের অংশ", "en": "Part of the reading above" },
+    "counts_note": {
+      "bn": "সংখ্যা মানে, ওই ভাষার লেখায় চিহ্নটা এভাবে কতবার পড়া হয়েছে। সংখ্যা ছাড়া বিকল্পগুলো শুধু সাইন লিস্টে আছে।",
+      "en": "Numbers: how often texts in that language read the sign so; a choice without one is only in the sign list."
+    }
+  },
+  "guide": {
+    "link": { "bn": "ইউনিকোড অংশের টার্ম", "en": "Terms in the Unicode section" },
+    "map": { "bn": "ইউনিকোড: ক্যারেক্টার ম্যাপ", "en": "Unicode: the character map" },
+    "map_intro": {
+      "bn": "ইউনিকোড অংশ প্রতিটি ক্যারেক্টারের তথ্য দেখায় ইউনিকোড ক্যারেক্টার ডেটাবেস থেকে। টার্মগুলো ইউনিকোডের নিজের ইংরেজি নামেই, বাংলা হরফে লেখা, যাতে ইউনিকোডের ডকুমেন্টে খুঁজে পাওয়া যায়।",
+      "en": "The Unicode section shows what the Unicode Character Database says about each character. The terms keep Unicode's own English names, so they can be looked up in Unicode's documents."
+    },
+    "unihan": { "bn": "ইউনিকোড: ইউনিহান", "en": "Unicode: Unihan" },
+    "unikemet": { "bn": "ইউনিকোড: ইউনিকেমেট", "en": "Unicode: Unikemet" },
+    "han": { "bn": "ইউনিকোড: হান ক্যারেক্টার", "en": "Unicode: Han characters" },
+    "han_intro": {
+      "bn": "হান ক্যারেক্টারের পাতা চাইনিজ ও জাপানিজ ক্যারেক্টার দেখায় কাংসি র‍্যাডিক্যাল আর শেখার লিস্টের লেভেল ধরে; ইন্সপেক্টরে প্রতিটি হান ক্যারেক্টারের জন্য বাড়তি অংশ থাকে।",
+      "en": "The Han characters page shows Chinese and Japanese characters by Kangxi radical and by the levels of learners' lists; the inspector has extra parts for each Han character."
+    },
+    "cuneify": { "bn": "ইউনিকোড: কীলকলিপি", "en": "Unicode: cuneiform" },
+    "cuneify_intro": {
+      "bn": "কীলকলিপির পাতায় প্রতিলিপি থেকে কীলকলিপি বানানো যায়, আবার কীলকলিপি থেকে প্রতিলিপিও। এটা অ্যান্ড্রু সিনিয়রের কিউনিফাই আর ORACC-এর সাইন লিস্ট ধরে কাজ করে। প্রত্নশাস্ত্রের গিলগামেশ, এনুমা এলিশ আর অন্য কীলকলিপির লেখাও একই নিয়মে বানানো।",
+      "en": "The cuneiform page turns transliteration into cuneiform and cuneiform into transliteration, after Andrew Senior's Cuneify and the ORACC sign list. প্রত্নশাস্ত্র's Gilgameš, Enūma eliš and other cuneiform texts are made by the same rules."
+    }
+  },
+
+  "credits": {
+    "title": { "bn": "ইউনিকোড ডেটার সোর্স", "en": "Unicode data sources" },
+    "intro": {
+      "bn": "ইউনিকোড অংশের ডেটা এই অভিধানের নিজের নয়, তাই অভিধানের CC BY-NC-SA লাইসেন্স এর ওপর খাটে না। প্রতিটি সোর্সের নিজের লাইসেন্স বহাল থাকে, নিচে যেমন দেওয়া আছে।",
+      "en": "The Unicode section's data isn't the dictionary's own, so the dictionary's CC BY-NC-SA licence doesn't apply to it. Each source keeps its own licence, as listed below."
+    },
+    "ucd": {
+      "bn": "নেম, ক্যাটাগরি, স্ক্রিপ্ট, ভার্শন, বাইডাই ক্লাস, উইডথ, লাইন ব্রেক, ইন্ডিক ও অ্যারাবিক ক্যাটাগরি, অ্যালিয়াস, আর নেমস লিস্টের নোট।",
+      "en": "Names, categories, scripts, versions, bidi classes, widths, line breaking, Indic and Arabic categories, aliases, and the names list's notes."
+    },
+    "unihan": { "bn": "CJK আইডিওগ্রাফের মিনিং, রিডিং, র‍্যাডিক্যাল ও ভ্যারিয়েন্ট।", "en": "Meanings, readings, radicals and variants of CJK ideographs." },
+    "unikemet": { "bn": "ইজিপশিয়ান হায়ারোগ্লিফের গার্ডিনার কোড, ডেসক্রিপশন ও ফাংশন।", "en": "Gardiner codes, descriptions and functions of Egyptian hieroglyphs." },
+    "security": { "bn": "কনফিউজেবল ক্যারেক্টার, আর আইডেন্টিফায়ারে কোন ক্যারেক্টার অ্যালাউড।", "en": "Confusable characters, and which characters identifiers allow." },
+    "emoji": { "bn": "ইমোজির গ্রুপ ও সাবগ্রুপ।", "en": "Emoji groups and subgroups." },
+    "licence_lead": { "bn": "উপরের সবকিছুর লাইসেন্স: ", "en": "All of the above is under the " },
+    "html": { "bn": "HTML-এ ক্যারেক্টারের নেমড রূপ, যেমন &copy;।", "en": "Named HTML forms of characters, such as &copy;." },
+    "han_heading": { "bn": "হান ক্যারেক্টারের ডেটা", "en": "Data for learning Han characters" },
+    "han_intro": {
+      "bn": "এই ডেটা নিচের সোর্সগুলো থেকে একসঙ্গে জোড়া হয়েছে, তার নিজের ডেসক্রিপশন অনুযায়ী। প্রতিটি সোর্সের লাইসেন্স বহাল থাকে; CC BY-SA সোর্স থেকে নেওয়া অংশ একই শর্তে আবার শেয়ার করা যায়।",
+      "en": "This data was put together from the sources below, as its own description lists them. Each keeps its licence; what comes from the CC BY-SA sources may be shared again on the same terms."
+    },
+    "rs": { "bn": "কাংসি র‍্যাডিক্যাল ও রেসিডুয়াল স্ট্রোক ধরে ক্যারেক্টারের ইনডেক্স (Unicode License v3)।", "en": "The index of characters by Kangxi radical and remaining strokes (Unicode License v3)." },
+    "cedict": { "bn": "পিনইন রিডিং ও ইংলিশ মিনিং (CC BY-SA 4.0)।", "en": "Pinyin readings and English meanings (CC BY-SA 4.0)." },
+    "edrdg": { "bn": "কাঞ্জির অন ও কুন রিডিং, মিনিং, জোয়ো গ্রেড, আর জাপানিজ শব্দ (CC BY-SA 4.0)।", "en": "Kanji on and kun readings, meanings, Jōyō grades, and Japanese words (CC BY-SA 4.0)." },
+    "strokes": { "bn": "স্ট্রোক অর্ডার ও আউটলাইন, Arphic-এর ফন্ট থেকে তৈরি (Arphic Public License)।", "en": "Stroke order and outlines, made from Arphic's fonts (Arphic Public License)." },
+    "ids": { "bn": "প্রতিটি ক্যারেক্টার কোন কোন অংশে গড়া (Ideographic Description Sequences), Andrew West-এর।", "en": "Which parts each character is built from (Ideographic Description Sequences), by Andrew West." },
+    "subtlex": { "bn": "সিনেমার সাবটাইটেলে ক্যারেক্টার কতবার আসে, জিপ্ফ স্কেলে।", "en": "How often each character appears in film subtitles, on the Zipf scale." },
+    "levels": {
+      "bn": "কোন লেভেলে কোন ক্যারেক্টার ও শব্দ শেখানো হয়। JLPT-র কোনো অফিশিয়াল লিস্ট নেই; এর লেভেলগুলো প্রচলিত আনঅফিশিয়াল লিস্ট থেকে।",
+      "en": "Which characters and words each level teaches. JLPT has no official list; its levels come from the usual unofficial ones."
+    },
+    "speech": { "bn": "রিডিং শোনানো হয় আপনার ব্রাউজারের নিজের ভয়েসে; কোনো অডিও এই সাইট থেকে আসে না।", "en": "Readings are spoken with your browser's own voices; no sound comes from this site." },
+    "fonts_heading": { "bn": "বেছে নেওয়ার ফন্ট", "en": "Fonts to choose from" },
+    "unifont": {
+      "bn": "প্রায় প্রতিটি ক্যারেক্টারের একটি বিটম্যাপ গ্লিফ, তাইওয়ানিজ, জাপানিজ ও ConScript রূপসহ। লাইসেন্স: SIL Open Font License 1.1, অথবা GNU GPL 2 বা পরের ভার্শন, ফন্ট এমবেডিং এক্সেপশনসহ।",
+      "en": "A bitmap glyph for almost every character, with Taiwanese, Japanese and ConScript forms. Licence: SIL Open Font License 1.1, or the GNU GPL 2 or later with the font embedding exception."
+    },
+    "last_resort": {
+      "bn": "প্রতিটি ক্যারেক্টারকে তার ব্লকের সাইন দিয়ে দেখায়, যাতে কোনো ফন্টে না থাকলেও বোঝা যায় ক্যারেক্টারটি কী। লাইসেন্স: SIL Open Font License 1.1।",
+      "en": "Shows each character as its block's sign, so you can tell what it is even when no font has it. Licence: SIL Open Font License 1.1."
+    },
+    "noto_cjk": { "bn": "চাইনিজ ও জাপানিজ ক্যারেক্টারের আঞ্চলিক রূপ (SIL Open Font License 1.1)।", "en": "Regional forms of Chinese and Japanese characters (SIL Open Font License 1.1)." },
+    "site_fonts": {
+      "bn": "ক্যারেক্টারগুলো দেখানো হয় এই সাইটের নিজের ফন্টে, বেশিরভাগই Google-এর Noto ফ্যামিলির (SIL Open Font License)। কোন ফন্ট কোথা থেকে এসেছে, তা src/fonts/README.txt-এ আছে।",
+      "en": "Characters show in the site's own fonts, mostly Google's Noto family (SIL Open Font License). Where each font comes from is in src/fonts/README.txt."
+    },
+    "back": { "bn": "← ইউনিকোডে ফিরুন", "en": "← Back to Unicode" },
+    "cuneify_heading": { "bn": "কীলকলিপি", "en": "Cuneiform" },
+    "cuneify_intro": {
+      "bn": "কীলকলিপির পাতা আর ইন্সপেক্টরে কীলকলিপির পাঠ নিচের সোর্সগুলো থেকে।",
+      "en": "The cuneiform page and the inspector's cuneiform readings come from the sources below."
+    },
+    "cuneify": {
+      "bn": "পাঠ থেকে চিহ্ন বের করার নিয়ম আর সংখ্যার চিহ্ন। এটা স্টিভ টিনির বানানো ORACC cuneify-র ওপর ভিত্তি করে।",
+      "en": "How a reading is turned into its sign, and the number signs, after Steve Tinney's ORACC cuneify."
+    },
+    "ogsl": { "bn": "কোন পাঠ কোন চিহ্নের, তার তালিকা।", "en": "The readings and their signs." },
+    "oracc_counts": {
+      "bn": "আক্কাদীয় লেখায় প্রতিটা চিহ্ন কোন পাঠে কতবার পড়া হয়েছে, মোট ৩২ লাখ বার।",
+      "en": "How often Akkadian texts read each sign each way (3.2 million readings), with Cuneify."
+    },
+    "ebl_signs": {
+      "bn": "সাইন লিস্টে নেই এমন কয়েকটা পাঠের চিহ্ন (qet, gel₂, buru₅…), আর যেসব পাঠের নম্বর জানা নেই সেগুলোর চিহ্ন।",
+      "en": "The signs of a few readings the sign list lacks (qet, gel₂, buru₅…), and of readings with an unknown index."
+    },
+    "osl": {
+      "bn": "ETCSL-এর যেসব পাঠ সাইন লিস্টে নেই (umme, iškila, saman₂, EN×KAR₂), সেগুলোর চিহ্ন, ওরাকের এখনকার সাইন লিস্ট আর ePSD2 মিলিয়ে।",
+      "en": "The signs of ETCSL’s readings the sign list lacks (umme, iškila, saman₂, EN×KAR₂), from Oracc’s current sign list, checked against ePSD2."
+    },
+    "etcsl_counts": {
+      "bn": "সুমেরীয় পাঠের হিসাব, ETCSL-এর বিলগামেশের কবিতা আর “এক মানুষ ও তার দেবতা” থেকে।",
+      "en": "The Sumerian readings' counts, from ETCSL's poems of Bilgames and A Man and His God."
+    },
+    "cuneiform_fonts": {
+      "bn": "বিভিন্ন যুগের ফন্ট: Assurbanipal, Santakku, SantakkuM, Ullikummi (সিলভি ভানসেভেরেন), আর Esagil। সাইটের নিজের ফন্ট Cuneiform OB।",
+      "en": "The hands' fonts: Assurbanipal, Santakku, SantakkuM, Ullikummi (Sylvie Vanséveren), Esagil; the site's font Cuneiform OB."
+    }
+  }
+}

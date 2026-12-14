@@ -1,0 +1,396 @@
+{
+  "ine-pro": {
+    "bn": "প্রত্ন-ইন্দো-ইউরোপীয়",
+    "en": "Proto-Indo-European",
+    "family": [
+      "Indo-European"
+    ],
+    "reconstructed": true
+  },
+  "iir-pro": {
+    "bn": "প্রত্ন-ইন্দো-ইরানীয়",
+    "en": "Proto-Indo-Iranian",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian"
+    ],
+    "reconstructed": true
+  },
+  "inc-pro": {
+    "bn": "প্রত্ন-ইন্দো-আর্য",
+    "en": "Proto-Indo-Aryan",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "reconstructed": true
+  },
+  "sa": {
+    "bn": "সংস্কৃত",
+    "en": "Sanskrit",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ]
+  },
+  "pra": {
+    "bn": "প্রাকৃত",
+    "en": "Prakrit",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ]
+  },
+  "bn": {
+    "bn": "বাংলা",
+    "en": "Bengali",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ]
+  },
+  "hi": {
+    "bn": "হিন্দি",
+    "en": "Hindi",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ]
+  },
+  "ur": {
+    "bn": "উর্দু",
+    "en": "Urdu",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ]
+  },
+  "ira-pro": {
+    "bn": "প্রত্ন-ইরানীয়",
+    "en": "Proto-Iranian",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ],
+    "reconstructed": true
+  },
+  "ae": {
+    "bn": "আবেস্তান",
+    "en": "Avestan",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "peo": {
+    "bn": "প্রাচীন ফারসি",
+    "en": "Old Persian",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "pal": {
+    "bn": "মধ্য ফারসি (পহলবি)",
+    "en": "Middle Persian (Pahlavi)",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "fa": {
+    "bn": "ফারসি",
+    "en": "Persian",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "kmr": {
+    "bn": "উত্তর কুর্দি",
+    "en": "Northern Kurdish",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "os": {
+    "bn": "ওসেটীয়",
+    "en": "Ossetian",
+    "family": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian"
+    ]
+  },
+  "grc": {
+    "bn": "প্রাচীন গ্রিক",
+    "en": "Ancient Greek",
+    "family": [
+      "Indo-European",
+      "Hellenic"
+    ]
+  },
+  "la": {
+    "bn": "লাতিন",
+    "en": "Latin",
+    "family": [
+      "Indo-European",
+      "Italic"
+    ]
+  },
+  "en": {
+    "bn": "ইংরেজি",
+    "en": "English",
+    "family": [
+      "Indo-European",
+      "Germanic"
+    ]
+  },
+  "ang": {
+    "bn": "প্রাচীন ইংরেজি",
+    "en": "Old English",
+    "family": [
+      "Indo-European",
+      "Germanic"
+    ]
+  },
+  "gem-pro": {
+    "bn": "প্রত্ন-জার্মানীয়",
+    "en": "Proto-Germanic",
+    "family": [
+      "Indo-European",
+      "Germanic"
+    ],
+    "reconstructed": true
+  },
+  "lt": {
+    "bn": "লিথুয়ানীয়",
+    "en": "Lithuanian",
+    "family": [
+      "Indo-European",
+      "Balto-Slavic"
+    ]
+  },
+  "sga": {
+    "bn": "প্রাচীন আইরিশ",
+    "en": "Old Irish",
+    "family": [
+      "Indo-European",
+      "Celtic"
+    ]
+  },
+  "afa-pro": {
+    "bn": "প্রত্ন-আফ্রো-এশীয়",
+    "en": "Proto-Afroasiatic",
+    "family": [
+      "Afroasiatic"
+    ],
+    "reconstructed": true
+  },
+  "sem-pro": {
+    "bn": "প্রত্ন-সেমেটিক",
+    "en": "Proto-Semitic",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "reconstructed": true
+  },
+  "akk": {
+    "bn": "আক্কাদীয়",
+    "en": "Akkadian",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ]
+  },
+  "hbo": {
+    "bn": "বাইবেলীয় হিব্রু",
+    "en": "Biblical Hebrew",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ]
+  },
+  "arc": {
+    "bn": "আরামীয়",
+    "en": "Aramaic",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ]
+  },
+  "syc": {
+    "bn": "ধ্রুপদী সিরীয়",
+    "en": "Classical Syriac",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ]
+  },
+  "ar": {
+    "bn": "আরবি",
+    "en": "Arabic",
+    "family": [
+      "Afroasiatic",
+      "Semitic"
+    ]
+  },
+  "egy": {
+    "bn": "প্রাচীন মিশরীয়",
+    "en": "Ancient Egyptian",
+    "family": [
+      "Afroasiatic",
+      "Egyptian"
+    ]
+  },
+  "cop": {
+    "bn": "কপ্টিক",
+    "en": "Coptic",
+    "family": [
+      "Afroasiatic",
+      "Egyptian"
+    ]
+  },
+  "trk-pro": {
+    "bn": "প্রত্ন-তুর্কীয়",
+    "en": "Proto-Turkic",
+    "family": [
+      "Turkic"
+    ],
+    "reconstructed": true
+  },
+  "trk-cmn": {
+    "bn": "প্রত্ন-সাধারণ তুর্কীয়",
+    "en": "Proto-Common Turkic",
+    "family": [
+      "Turkic",
+      "Common Turkic"
+    ],
+    "reconstructed": true
+  },
+  "otk": {
+    "bn": "প্রাচীন তুর্কীয়",
+    "en": "Old Turkic",
+    "family": [
+      "Turkic",
+      "Common Turkic"
+    ]
+  },
+  "trk-oat": {
+    "bn": "প্রাচীন আনাতোলীয় তুর্কি",
+    "en": "Old Anatolian Turkish",
+    "family": [
+      "Turkic",
+      "Common Turkic",
+      "Oghuz"
+    ]
+  },
+  "ota": {
+    "bn": "উসমানীয় তুর্কি",
+    "en": "Ottoman Turkish",
+    "family": [
+      "Turkic",
+      "Common Turkic",
+      "Oghuz"
+    ]
+  },
+  "tr": {
+    "bn": "তুর্কি",
+    "en": "Turkish",
+    "family": [
+      "Turkic",
+      "Common Turkic",
+      "Oghuz"
+    ]
+  },
+  "xgn-pro": {
+    "bn": "প্রত্ন-মঙ্গোলীয়",
+    "en": "Proto-Mongolic",
+    "family": [
+      "Mongolic"
+    ],
+    "reconstructed": true
+  },
+  "xng": {
+    "bn": "মধ্য মঙ্গোল",
+    "en": "Middle Mongol",
+    "family": [
+      "Mongolic"
+    ]
+  },
+  "cmg": {
+    "bn": "ধ্রুপদী মঙ্গোল",
+    "en": "Classical Mongolian",
+    "family": [
+      "Mongolic"
+    ]
+  },
+  "mn": {
+    "bn": "মঙ্গোল",
+    "en": "Mongolian",
+    "family": [
+      "Mongolic"
+    ]
+  },
+  "txb": {
+    "bn": "তোখারীয় খ",
+    "en": "Tocharian B",
+    "family": [
+      "Indo-European",
+      "Tocharian"
+    ]
+  },
+  "hit": {
+    "bn": "হিত্তীয়",
+    "en": "Hittite",
+    "family": [
+      "Indo-European",
+      "Anatolian"
+    ]
+  },
+  "sux": {
+    "bn": "সুমেরীয়",
+    "en": "Sumerian",
+    "family": [
+      "Language isolate"
+    ]
+  },
+  "uga": {
+    "bn": "উগারিটীয়",
+    "en": "Ugaritic",
+    "family": [
+      "Afroasiatic",
+      "Semitic",
+      "Northwest Semitic"
+    ]
+  },
+  "ccs-pro": {
+    "bn": "প্রত্ন-কার্তভেলীয়",
+    "en": "Proto-Kartvelian",
+    "family": [
+      "Kartvelian"
+    ],
+    "reconstructed": true
+  },
+  "xhu": {
+    "bn": "হুরীয়",
+    "en": "Hurrian",
+    "family": [
+      "Hurro-Urartian"
+    ]
+  }
+}

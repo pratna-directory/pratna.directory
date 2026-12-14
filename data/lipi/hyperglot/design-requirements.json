@@ -1,0 +1,262 @@
+{
+  "scripts": {
+    "Arab": [
+      {
+        "note": "Positional forms of the characters (initial, medial, and final forms) and some ligatures are required for proper representation of the language.",
+        "languages": [
+          "acm",
+          "acw",
+          "afb",
+          "ajp",
+          "apd",
+          "arb",
+          "ars",
+          "arz",
+          "azb",
+          "ckb",
+          "pan",
+          "pbu",
+          "pes",
+          "skr",
+          "snd",
+          "swb",
+          "uig",
+          "urd",
+          "uzs",
+          "zdj",
+          "zsm"
+        ]
+      },
+      {
+        "note": "Nastaliq style of the Arabic script is preferred.",
+        "languages": [
+          "pan",
+          "snd",
+          "urd"
+        ]
+      },
+      {
+        "note": "Uses Persian numerals (extended Arabic-Indic digits) that have their own codepoints separate from the Arabic-script numerals.",
+        "languages": [
+          "pes",
+          "snd"
+        ]
+      },
+      {
+        "note": "Uyghur language permits hyphenation, thus it is relevant to provide a language-specific version of the hyphen.",
+        "languages": [
+          "uig"
+        ]
+      },
+      {
+        "note": "Uses Persian numerals (extended Arabic-Indic digits) that have their own codepoints separate from the Arabic-script numerals. However, the forms of 4 and 7 differ from the exemplars associated with the codepoints in the Unicode specifications (the Persian forms).",
+        "alternates": "۴ ۷",
+        "languages": [
+          "urd"
+        ]
+      }
+    ],
+    "Beng": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "asm",
+          "ben",
+          "bpy",
+          "ctg",
+          "haj",
+          "mni",
+          "rah",
+          "rkt"
+        ]
+      }
+    ],
+    "Cakm": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "ccp"
+        ]
+      }
+    ],
+    "Copt": [
+      {
+        "note": "Some authors prefer to use dot mark above instead of macron.",
+        "alternates": "◌̄ ◌̇",
+        "languages": [
+          "onw"
+        ]
+      },
+      {
+        "note": "Nearly all Old Nubian texts have been written in a slanted uncial variant of the Coptic script.",
+        "languages": [
+          "onw"
+        ]
+      }
+    ],
+    "Deva": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "awa",
+          "brx",
+          "dgo",
+          "hin",
+          "mag",
+          "mai",
+          "mar",
+          "npi",
+          "san",
+          "snd"
+        ]
+      },
+      {
+        "note": "Marathi Devanagari (sometimes called Balbodh) uses different forms for some characters, as well as conjunct ligatures, compared with Hindi Devanagari (the default exemplars in the Unicode specification), e.g. ‹र› (eyelash reph), ‹ल›, ‹श›, or numerals 5 and 8.",
+        "alternates": "र ल श ५ ८",
+        "languages": [
+          "mar"
+        ]
+      },
+      {
+        "note": "Nepali Devanagari uses different forms for some characters, as well as conjunct ligatures, compared with Hindi Devanagari (the default exemplars in the Unicode specification).",
+        "alternates": "झ १ ५ ८ ९",
+        "languages": [
+          "npi"
+        ]
+      },
+      {
+        "note": "The Nepali orthography prefers a smaller number of conjunct ligatures than commonly used in Hindi or Marathi.",
+        "languages": [
+          "npi"
+        ]
+      },
+      {
+        "note": "Sanskrit Devanagari uses different forms for some characters, as well as conjunct ligatures, compared with Hindi Devanagari (the default exemplars in the Unicode specification).",
+        "alternates": "र ल श ५ ८ ९",
+        "languages": [
+          "san"
+        ]
+      }
+    ],
+    "Gujr": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "guj"
+        ]
+      }
+    ],
+    "Guru": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "pan"
+        ]
+      }
+    ],
+    "Khmr": [
+      {
+        "note": "Mark positioning and some character combinations (ligatures) have to be resolved to properly represent the language.",
+        "languages": [
+          "khm"
+        ]
+      }
+    ],
+    "Knda": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "kan"
+        ]
+      }
+    ],
+    "Laoo": [
+      {
+        "note": "Mark positioning and some character combinations (ligatures) have to be resolved to properly represent the language.",
+        "languages": [
+          "lao"
+        ]
+      }
+    ],
+    "Mlym": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "mal"
+        ]
+      }
+    ],
+    "Mymr": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "mnw",
+          "mya",
+          "shn"
+        ]
+      }
+    ],
+    "Orya": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "ori"
+        ]
+      },
+      {
+        "note": "The symbol Om is expressed as a ligature of the character “ଓ” and candrabindu sign.",
+        "languages": [
+          "ori"
+        ]
+      }
+    ],
+    "Sinh": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "sin"
+        ]
+      }
+    ],
+    "Taml": [
+      {
+        "note": "Mark positioning and precomposed sign (matra) forms are required for proper representation of the language.",
+        "languages": [
+          "tam"
+        ]
+      },
+      {
+        "note": "The conjunct letters ‹க்ஷ› and ‹ஸ்ரீ› should be acknowledged as separate from other conjunct matra forms.",
+        "alternates": "க்ஷ ஸ்ரீ",
+        "languages": [
+          "tam"
+        ]
+      }
+    ],
+    "Telu": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "tel"
+        ]
+      }
+    ],
+    "Thai": [
+      {
+        "note": "Mark positioning and some character combinations (ligatures) have to be resolved to properly represent the language.",
+        "languages": [
+          "tha"
+        ]
+      }
+    ],
+    "Tibt": [
+      {
+        "note": "Mark positioning and numerous precomposed forms (namely conjunct ligatures) are required for proper representation of the language.",
+        "languages": [
+          "bod",
+          "dzo"
+        ]
+      }
+    ]
+  }
+}
