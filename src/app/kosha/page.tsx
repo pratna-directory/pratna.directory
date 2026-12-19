@@ -10,7 +10,7 @@ import { getAllEntries } from "@/lib/data/loader";
 import { toBnDigits } from "@/lib/format";
 import { LANGUAGES } from "@/lib/reference/languages";
 import { canonical } from "@/lib/seo";
-import { KOSHA_DESCRIPTION } from "@/lib/site";
+import { KOSHA_DESCRIPTION, KOSHA_LIST_MEANINGS } from "@/lib/site";
 
 // Searches have their own addresses (/kosha?q=...), and all of them are this one page to a search engine.
 export const metadata: Metadata = { title: "প্রত্নকোষ", description: KOSHA_DESCRIPTION, ...canonical("/kosha") };
@@ -70,12 +70,14 @@ export default function KoshaPage() {
                         <span className="font-bengali text-xl text-accent decoration-1 underline-offset-4 group-hover:underline">{row.bn}</span>
                         <span className="italic text-stone-600 dark:text-stone-400">{row.latin}</span>
                       </span>
-                      <span className="block text-sm text-stone-600 dark:text-stone-400">
-                        <span lang="bn" className="lang-bn font-bengali">
-                          {row.glossBn}
+                      {KOSHA_LIST_MEANINGS && (
+                        <span className="block text-sm text-stone-600 dark:text-stone-400">
+                          <span lang="bn" className="lang-bn font-bengali">
+                            {row.glossBn}
+                          </span>
+                          <span className="lang-en">{row.glossEn}</span>
                         </span>
-                        <span className="lang-en">{row.glossEn}</span>
-                      </span>
+                      )}
                     </Link>
                   </li>
                 ))}

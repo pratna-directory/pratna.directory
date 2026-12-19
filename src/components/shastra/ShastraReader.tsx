@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useMemo, useState, type CSSProperties } from "react";
-import { Check, Copy, Plus, X } from "lucide-react";
+import dynamic from "next/dynamic";
+import { Check, Copy, Plus, Share2, X } from "lucide-react";
 import T from "@/components/i18n/T";
 import { plainText } from "@/lib/shastra/markup";
 import { toBnDigits } from "@/lib/format";
@@ -14,6 +15,9 @@ import { layersOf, transliterate } from "@/lib/shastra/translit";
 import type { SegmentKind, ShastraSegment, ShastraVersion } from "@/lib/shastra/types";
 import type { ISO15924ScriptCode } from "@/types/pratnakosha";
 import MarkupText from "./MarkupText";
+
+// Loaded the first time someone makes a picture of a verse, not with every chapter.
+const VerseCardDialog = dynamic(() => import("./VerseCardDialog"), { ssr: false });
 
 const SANSKRIT_KEY = "pratnakosha-shastra-sanskrit";
 /** Whether verses an edition leaves out, filled in from a later text (the Textus Receptus), are shown. */
@@ -38,7 +42,7 @@ const VA_MODES: Array<{ id: VaMode; bn: string; en: string; title: string }> = [
  * A row of options joined in one frame, as the site's other switches are (Simple / Detailed): square, and the
  * chosen one filled. With `multiple`, several can be on at once.
  */
-function Segmented<T extends string>({
+export function Segmented<T extends string>({
   label,
   options,
   isOn,
@@ -336,6 +340,8 @@ export default function ShastraReader({
   const [va, setVa] = useState<VaMode>("va");
   const [copied, setCopied] = useState<number | null>(null);
   const [copiedText, setCopiedText] = useState<number | null>(null);
+  /** The verse being made into a picture: its row, and its number. */
+  const [card, setCard] = useState<{ row: HTMLElement; n: string } | null>(null);
   const hasSanskrit = stored.some((version) => version.sanskrit);
   const hasLater = Boolean(variants?.includes("later"));
   const [showLater, setShowLater] = useState(true);
@@ -735,6 +741,15 @@ export default function ShastraReader({
                   >
                     {copiedText === index ? <Check className="h-3.5 w-3.5" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
                   </button>
+                  <button
+                    type="button"
+                    onClick={(event) => setCard({ row: event.currentTarget.closest("li")!, n: n! })}
+                    aria-label="Share as an image"
+                    title="Share as an image, with its reference"
+                    className="text-muted opacity-0 transition-opacity hover:text-accent focus-visible:opacity-100 group-hover:opacity-100 [@media(hover:none)]:opacity-100"
+                  >
+                    <Share2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
                   {pages?.[index] && (
                     // Where a page of the Pali Text Society's edition begins: the reference scholars cite (D I 1).
                     <span className="font-mono text-[10px] leading-tight text-muted" title="Pali Text Society edition: volume and page">
@@ -785,6 +800,16 @@ export default function ShastraReader({
           );
         })}
       </ol>
+      {card && (
+        <VerseCardDialog
+          row={card.row}
+          versions={visible}
+          title={title}
+          label={labelOf(card.n)}
+          fileName={`${workSlug}-${labelOf(card.n).en}.png`.replace(/[^\p{L}\p{M}\p{N}.]+/gu, "-")}
+          onClose={() => setCard(null)}
+        />
+      )}
     </div>
   );
 }

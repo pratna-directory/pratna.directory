@@ -25,7 +25,7 @@ import { useFitPlaceholder } from "./useFitPlaceholder";
 import FilterSelect from "./FilterSelect";
 import SeeAll from "./SeeAll";
 import ShastraHomeSearch from "@/components/shastra/ShastraHomeSearch";
-import { PILLARS, SHASTRA_LISTED, type Face, type Pillar } from "@/lib/site";
+import { KOSHA_LIST_MEANINGS, PILLARS, SHASTRA_LISTED, type Face, type Pillar } from "@/lib/site";
 import AllSearch from "./AllSearch";
 import LipiSearch from "./LipiSearch";
 import KramaTab from "./KramaTab";
@@ -151,13 +151,16 @@ function ResultRow({ row }: { row: SearchRow }) {
           </span>
           <SourceTag row={row} className="ml-auto hidden max-w-[40%] shrink-0 pl-3 sm:inline" />
         </div>
+        {/* The short meaning, unless KOSHA_LIST_MEANINGS is off; the source still shows on phones. */}
         <div className="mt-0.5 flex min-w-0 items-baseline gap-2">
-          <p className="min-w-0 flex-1 truncate text-sm text-stone-700 dark:text-stone-300">
-            <span lang="bn" className="lang-bn font-bengali">
-              {row.glossBn}
-            </span>
-            <span className="lang-en">{row.glossEn}</span>
-          </p>
+          {KOSHA_LIST_MEANINGS && (
+            <p className="min-w-0 flex-1 truncate text-sm text-stone-700 dark:text-stone-300">
+              <span lang="bn" className="lang-bn font-bengali">
+                {row.glossBn}
+              </span>
+              <span className="lang-en">{row.glossEn}</span>
+            </p>
+          )}
           <SourceTag row={row} className="max-w-[45%] shrink-0 sm:hidden" />
         </div>
       </Link>

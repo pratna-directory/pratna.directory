@@ -96,6 +96,12 @@ export function pillarOf(pathname: string): Pillar | null {
  */
 export const SHASTRA_LISTED = true;
 
+/**
+ * Whether প্রত্নকোষ's lists of entries show each name's short meaning under it: /kosha's index and results, and the
+ * names in the homepage's search. Off, a list shows the names alone, so the meaning is read on the entry's page.
+ */
+export const KOSHA_LIST_MEANINGS = false;
+
 /** What search results and link previews say about the site as a whole. */
 export const SITE_DESCRIPTION =
   "প্রত্ন: প্রাচীন গ্রন্থের পাঠাগার প্রত্নশাস্ত্র আর নামের অভিধান প্রত্নকোষ। আসছে ঘটনাপঞ্জি প্রত্নক্রম আর লিপির সংকলন প্রত্নলিপি। " +

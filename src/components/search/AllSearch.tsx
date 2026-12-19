@@ -7,6 +7,7 @@ import { X } from "lucide-react";
 import { useLang, type Lang } from "@/components/i18n/LanguageProvider";
 import T from "@/components/i18n/T";
 import { filterRows, type SearchRow } from "@/lib/search";
+import { KOSHA_LIST_MEANINGS } from "@/lib/site";
 import type { SearchResponse } from "@/lib/shastra/search-index";
 import { useSlashFocus } from "./useSlashFocus";
 import Writing from "@/components/brand/Writing";
@@ -161,9 +162,11 @@ export default function AllSearch({ rows }: { rows: SearchRow[] }) {
                 <Link href={`/entry/${row.slug}`} className="group flex items-baseline gap-2 py-2">
                   <span className="shrink-0 font-bengali text-xl text-accent group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">{row.bn}</span>
                   <span className="shrink-0 italic text-stone-600 dark:text-stone-400">{row.latin}</span>
-                  <span className="min-w-0 truncate text-sm text-muted">
-                    <T bn={bn(row.glossBn)} en={row.glossEn} />
-                  </span>
+                  {KOSHA_LIST_MEANINGS && (
+                    <span className="min-w-0 truncate text-sm text-muted">
+                      <T bn={bn(row.glossBn)} en={row.glossEn} />
+                    </span>
+                  )}
                 </Link>
               </li>
             ))}

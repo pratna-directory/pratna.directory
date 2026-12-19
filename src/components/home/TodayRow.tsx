@@ -3,7 +3,9 @@ import { Fragment, type ReactNode } from "react";
 import AncientGlyph from "@/components/brand/AncientGlyph";
 import T from "@/components/i18n/T";
 import ScriptText from "@/components/typography/ScriptText";
+import MoonPhase from "./MoonPhase";
 import { PILLARS, type Pillar } from "@/lib/site";
+import type { MoonDay } from "@/lib/moonData";
 import type { today } from "@/lib/today";
 import { siteScript } from "@/lib/unicode/fonts";
 import type { ISO15924ScriptCode, ISO639LanguageCode } from "@/types/pratnakosha";
@@ -74,7 +76,7 @@ function Column({ pillar, kind, className, children }: { pillar: Pillar; kind: {
  * side by side, each with its pick of the day (src/lib/today.ts): a verse from প্রত্নশাস্ত্র, which leads, a name from
  * প্রত্নকোষ, an event on this date from প্রত্নক্রম once it's open, and a character for প্রত্নলিপি.
  */
-export default function TodayRow({ date, name, verse, event, character }: ReturnType<typeof today>) {
+export default function TodayRow({ date, name, verse, event, character, moon }: ReturnType<typeof today> & { moon: MoonDay }) {
   const { weekday, bangla, gregorian, hebrew, hijri } = date;
   return (
     <section aria-labelledby="today" className="mx-auto w-full max-w-6xl">
@@ -89,6 +91,7 @@ export default function TodayRow({ date, name, verse, event, character }: Return
             en={dayLine([weekday.en, gregorian.en, bangla.en], [hebrew.en, hijri.en])}
           />
         </p>
+        <MoonPhase day={moon} />
       </header>
 
       <div className="grid md:grid-cols-3 lg:grid-cols-[2.2fr_1fr_1fr_1fr]">
